@@ -1,56 +1,7 @@
 {
-  "last_run": "2026-11-28T23:08:29Z",
+  "last_run": "2026-11-28T23:15:29Z",
   "seeded": true,
   "variants": {
-    "43860802240694": {
-      "in_stock": true,
-      "is_preorder": false,
-      "last_seen": "2026-11-14T23:15:22Z",
-      "price": 100.69,
-      "title": "Pokemon: SV10 Destined Rivals - Elite Trainer Box"
-    },
-    "45412850892982": {
-      "in_stock": true,
-      "is_preorder": false,
-      "last_seen": "2026-11-14T23:15:22Z",
-      "price": 27.0,
-      "title": "Pokemon TCG:  ME05 Pitch Black Booster Bundle"
-    },
-    "68064468959414": {
-      "in_stock": true,
-      "is_preorder": false,
-      "last_seen": "2026-11-14T23:15:22Z",
-      "price": 80.0,
-      "title": "Pokemon TCG: First Partner Illustration Collection - Series 1 + 2 + 3 Bundle"
-    },
-    "68064644366518": {
-      "in_stock": true,
-      "is_preorder": false,
-      "last_seen": "2026-11-14T23:15:22Z",
-      "price": 30.0,
-      "title": "Pokemon TCG: 30th Anniversary Poster Collection"
-    },
-    "68064764952758": {
-      "in_stock": true,
-      "is_preorder": false,
-      "last_seen": "2026-11-14T23:15:22Z",
-      "price": 22.0,
-      "title": "Pokemon TCG: 30th Anniversary Knockout Collection"
-    },
-    "68064870006966": {
-      "in_stock": true,
-      "is_preorder": false,
-      "last_seen": "2026-11-14T23:15:22Z",
-      "price": 52.0,
-      "title": "Pokemon TCG: 30th Anniversary Booster Bundle"
-    },
-    "68065201029302": {
-      "in_stock": true,
-      "is_preorder": false,
-      "last_seen": "2026-11-14T23:15:22Z",
-      "price": 99.99,
-      "title": "Pokemon TCG: 30th Anniversary Elite Trainer Box"
-    },
     "68099796172982": {
       "in_stock": false,
       "is_preorder": false,
