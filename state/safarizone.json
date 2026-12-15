@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-15T16:44:53Z",
+  "last_run": "2026-12-15T16:55:33Z",
   "seeded": true,
   "variants": {
     "67587022323894": {
@@ -71,6 +71,13 @@
       "last_seen": "2026-12-15T04:19:53Z",
       "price": 99.99,
       "title": "Pokemon TCG: Mega Forces Tin Case (2 Sets of tins)"
+    },
+    "68411110326454": {
+      "in_stock": true,
+      "is_preorder": false,
+      "last_seen": "2026-12-15T16:55:33Z",
+      "price": 1200.0,
+      "title": "Pokemon TCG: 30th Anniversary Ultra Premium Collection - Sealed Case Double Boxed"
     }
   }
 }
