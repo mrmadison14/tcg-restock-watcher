@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-16T22:47:48Z",
+  "last_run": "2026-12-16T22:51:35Z",
   "seeded": true,
   "variants": {
     "67587022323894": {
@@ -82,58 +82,51 @@
     "68422429081782": {
       "in_stock": false,
       "is_preorder": false,
-      "last_seen": "2026-12-16T19:17:26Z",
+      "last_seen": "2026-12-16T19:10:16Z",
       "price": 525.0,
       "title": "Pokemon TCG: ME06 Delta Reign Elite Trainer Box - Case"
     },
     "68422436094134": {
       "in_stock": true,
       "is_preorder": false,
-      "last_seen": "2026-12-16T19:17:26Z",
+      "last_seen": "2026-12-16T19:24:58Z",
       "price": 730.0,
       "title": "Pokemon TCG: ME06 Delta Reign Sleeved Booster - Case"
     },
     "68422436552886": {
       "in_stock": false,
       "is_preorder": false,
-      "last_seen": "2026-12-16T19:17:26Z",
+      "last_seen": "2026-12-16T19:10:16Z",
       "price": 194.99,
       "title": "Pokemon TCG: ME06 Delta Reign 3 Pack Blister - Case"
     },
     "68422437011638": {
       "in_stock": true,
       "is_preorder": false,
-      "last_seen": "2026-12-16T19:17:26Z",
+      "last_seen": "2026-12-16T19:24:58Z",
       "price": 600.0,
       "title": "Pokemon TCG: 30th Anniversary Ultra Premium Collection - Set of Day and Night"
     },
     "68422642860214": {
       "in_stock": true,
       "is_preorder": false,
-      "last_seen": "2026-12-16T19:17:26Z",
+      "last_seen": "2026-12-16T19:24:58Z",
       "price": 680.0,
       "title": "Pokemon TCG: ME06 Delta Reign Booster Bundle - Case"
     },
     "68426442244278": {
       "in_stock": true,
       "is_preorder": false,
-      "last_seen": "2026-12-16T20:44:52Z",
+      "last_seen": "2026-12-16T20:37:34Z",
       "price": 680.0,
       "title": "Pokemon TCG: ME06 Delta Reign Booster Bundle - Case"
-    },
-    "68426444931254": {
-      "in_stock": true,
-      "is_preorder": false,
-      "last_seen": "2026-12-16T20:44:52Z",
-      "price": 600.0,
-      "title": "Pokémon TCG: 30th Anniversary Ultra Premium Collection - Set of Day and Night"
     },
     "68426445652150": {
       "in_stock": true,
       "is_preorder": false,
-      "last_seen": "2026-12-16T20:44:52Z",
+      "last_seen": "2026-12-16T21:14:54Z",
       "price": 730.0,
-      "title": "Pokémon TCG: ME06 Delta Reign Sleeved Booster - Case"
+      "title": "Pokemon TCG: ME06 Delta Reign Sleeved Booster - Case"
     }
   }
 }
