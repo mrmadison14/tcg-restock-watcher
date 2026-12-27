@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-27T02:15:35Z",
+  "last_run": "2026-12-27T03:50:31Z",
   "seeded": true,
   "variants": {
     "67587022323894": {
@@ -82,7 +82,7 @@
     "68422428491958": {
       "in_stock": false,
       "is_preorder": false,
-      "last_seen": "2026-12-27T02:15:35Z",
+      "last_seen": "2026-12-27T03:50:31Z",
       "price": 70.01,
       "title": "Pokemon TCG: 30th Anniversary Elite Trainer Box"
     },
@@ -178,16 +178,16 @@
       "title": "Pokemon TCG: ME06 Delta Reign Sleeved Booster - Case"
     },
     "68437875228854": {
-      "in_stock": true,
+      "in_stock": false,
       "is_preorder": false,
-      "last_seen": "2026-12-18T17:25:34Z",
-      "price": 600.0,
+      "last_seen": "2026-12-27T03:50:31Z",
+      "price": 570.0,
       "title": "Pokemon TCG: 30th Anniversary Ultra Premium Collection - Set of Day and Night"
     },
     "68437923561654": {
       "in_stock": false,
       "is_preorder": false,
-      "last_seen": "2026-12-27T02:15:35Z",
+      "last_seen": "2026-12-27T03:50:31Z",
       "price": 80.0,
       "title": "Pokemon TCG: 30th Anniversary Figure Collection Box Set"
     },
@@ -201,15 +201,15 @@
     "68437927231670": {
       "in_stock": false,
       "is_preorder": false,
-      "last_seen": "2026-12-27T02:15:35Z",
+      "last_seen": "2026-12-27T03:50:31Z",
       "price": 18.99,
       "title": "Pokemon TCG: 30th Anniversary Poster Collection Box"
     },
     "68437934506166": {
-      "in_stock": true,
+      "in_stock": false,
       "is_preorder": false,
-      "last_seen": "2026-12-18T17:25:34Z",
-      "price": 52.0,
+      "last_seen": "2026-12-27T03:50:31Z",
+      "price": 47.55,
       "title": "Pokemon TCG: 30th Anniversary Booster Bundle"
     },
     "68437937651894": {
@@ -232,6 +232,13 @@
       "last_seen": "2026-12-21T17:44:30Z",
       "price": 1050.0,
       "title": "Pokemon TCG: 30th Anniversary Elite Trainer Box - Case Double Boxed"
+    },
+    "68648351367350": {
+      "in_stock": false,
+      "is_preorder": false,
+      "last_seen": "2026-12-27T03:50:31Z",
+      "price": 40.0,
+      "title": "Pokemon TCG: 30th Anniversary Binder Collection"
     }
   }
 }
