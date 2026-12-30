@@ -1,7 +1,14 @@
 {
-  "last_run": "2026-12-30T01:35:20Z",
+  "last_run": "2026-12-30T02:45:24Z",
   "seeded": true,
   "variants": {
+    "68065252737206": {
+      "in_stock": true,
+      "is_preorder": false,
+      "last_seen": "2026-12-30T02:45:24Z",
+      "price": 59.99,
+      "title": "Pokemon TCG: ME06 Delta Reign Elite Trainer Box"
+    },
     "68422428491958": {
       "in_stock": false,
       "is_preorder": false,
