@@ -4,15 +4,15 @@
   "pokemon": {
     "151 alakazam ex collection": {
       "display_name": "151: Alakazam ex Collection",
-      "market_usd": 117.49
+      "market_usd": 116.81
     },
     "151 binder collection": {
       "display_name": "151 Binder Collection",
-      "market_usd": 203.95
+      "market_usd": 203.97
     },
     "151 booster bundle": {
       "display_name": "151 Booster Bundle",
-      "market_usd": 180.41
+      "market_usd": 178.89
     },
     "151 booster bundle display": {
       "display_name": "151 Booster Bundle Display",
@@ -24,7 +24,7 @@
     },
     "151 booster pack": {
       "display_name": "151 Booster Pack",
-      "market_usd": 28.42
+      "market_usd": 28.41
     },
     "151 center elite trainer box exclusive": {
       "display_name": "151 Pokemon Center Elite Trainer Box (Exclusive)",
@@ -32,7 +32,7 @@
     },
     "151 elite trainer box": {
       "display_name": "151 Elite Trainer Box",
-      "market_usd": 489.45
+      "market_usd": 492.85
     },
     "151 mini tin arcanine omanyte": {
       "display_name": "151 Mini Tin [Arcanine & Omanyte]",
@@ -68,7 +68,7 @@
     },
     "151 mini tin machamp cubone": {
       "display_name": "151 Mini Tin [Machamp & Cubone]",
-      "market_usd": 51.73
+      "market_usd": 51.46
     },
     "151 mini tin magneton ekans": {
       "display_name": "151 Mini Tin [Magneton & Ekans]",
@@ -80,7 +80,7 @@
     },
     "151 mini tin weezing scyther": {
       "display_name": "151 Mini Tin [Weezing & Scyther]",
-      "market_usd": 48.96
+      "market_usd": 48.87
     },
     "151 poster collection": {
       "display_name": "151 Poster Collection",
@@ -88,23 +88,23 @@
     },
     "151 ultra premium collection": {
       "display_name": "151 Ultra-Premium Collection",
-      "market_usd": 816.97
+      "market_usd": 820.17
     },
     "151 zapdos ex collection": {
       "display_name": "151: Zapdos ex Collection",
-      "market_usd": 106.24
+      "market_usd": 106.16
     },
     "30th celebration binder collection": {
       "display_name": "30th Celebration Binder Collection",
-      "market_usd": 51.94
+      "market_usd": 51.1
     },
     "30th celebration binder collection case": {
       "display_name": "30th Celebration Binder Collection Case",
-      "market_usd": 240.01
+      "market_usd": 245.01
     },
     "30th celebration booster bundle": {
       "display_name": "30th Celebration Booster Bundle",
-      "market_usd": 68.27
+      "market_usd": 66.92
     },
     "30th celebration booster bundle case": {
       "display_name": "30th Celebration Booster Bundle Case",
@@ -112,27 +112,27 @@
     },
     "30th celebration booster pack": {
       "display_name": "30th Celebration Booster Pack",
-      "market_usd": 8.95
+      "market_usd": 8.94
     },
     "30th celebration center elite trainer box": {
       "display_name": "30th Celebration Pokemon Center Elite Trainer Box",
-      "market_usd": 316.42
+      "market_usd": 300.9
     },
     "30th celebration classic collection pack": {
       "display_name": "30th Celebration Classic Collection Pack",
-      "market_usd": 72.77
+      "market_usd": 75.12
     },
     "30th celebration ditto premium collection": {
       "display_name": "30th Celebration Ditto Premium Collection",
-      "market_usd": 85.47
+      "market_usd": 85.83
     },
     "30th celebration ditto premium collection case": {
       "display_name": "30th Celebration Ditto Premium Collection Case",
-      "market_usd": 399.3
+      "market_usd": 404.37
     },
     "30th celebration elite trainer box": {
       "display_name": "30th Celebration Elite Trainer Box",
-      "market_usd": 129.03
+      "market_usd": 128.6
     },
     "30th celebration elite trainer box case": {
       "display_name": "30th Celebration Elite Trainer Box Case",
@@ -140,11 +140,11 @@
     },
     "30th celebration ex tin case international version": {
       "display_name": "30th Celebration ex Tin Case (International Version)",
-      "market_usd": 203.39
+      "market_usd": 204.19
     },
     "30th celebration ex tin greninja ex international version": {
       "display_name": "30th Celebration ex Tin [Greninja ex] (International Version)",
-      "market_usd": 36.2
+      "market_usd": 35.83
     },
     "30th celebration ex tin greninja ex retail version": {
       "display_name": "30th Celebration ex Tin [Greninja ex] (Retail Version)",
@@ -152,7 +152,7 @@
     },
     "30th celebration ex tin set of 2 international version": {
       "display_name": "30th Celebration ex Tin [Set of 2] (International Version)",
-      "market_usd": 68.38
+      "market_usd": 68.32
     },
     "30th celebration ex tin set of 2 retail version": {
       "display_name": "30th Celebration ex Tin [Set of 2] (Retail Version)",
@@ -160,47 +160,47 @@
     },
     "30th celebration ex tin sylveon ex international version": {
       "display_name": "30th Celebration ex Tin [Sylveon ex] (International Version)",
-      "market_usd": 36.77
+      "market_usd": 37.31
     },
     "30th celebration ex tin sylveon ex retail version": {
       "display_name": "30th Celebration ex Tin [Sylveon ex] (Retail Version)",
-      "market_usd": 50.85
+      "market_usd": 51.76
     },
     "30th celebration figure collection case": {
       "display_name": "30th Celebration Figure Collection Case",
-      "market_usd": 241.03
+      "market_usd": 242.83
     },
     "30th celebration figure collection mew": {
       "display_name": "30th Celebration Figure Collection [Mew]",
-      "market_usd": 54.62
+      "market_usd": 53.61
     },
     "30th celebration figure collection mewtwo": {
       "display_name": "30th Celebration Figure Collection [Mewtwo]",
-      "market_usd": 55.16
+      "market_usd": 52.96
     },
     "30th celebration knock out collection": {
       "display_name": "30th Celebration Knock Out Collection",
-      "market_usd": 21.25
+      "market_usd": 20.08
     },
     "30th celebration knock out collection case": {
       "display_name": "30th Celebration Knock Out Collection Case",
-      "market_usd": 437.39
+      "market_usd": 442.19
     },
     "30th celebration mini tin 4 pack sam s club espeon pikachu day mew lapras": {
       "display_name": "Pokémon 30th Celebration Mini Tin 4-Pack (Sam's Club) [Espeon, Pikachu (Day), Mew, Lapras]",
-      "market_usd": 66.69
+      "market_usd": 66.45
     },
     "30th celebration mini tin 4 pack sam s club moltres toxtricity lapras pikachu day": {
       "display_name": "Pokémon 30th Celebration Mini Tin 4-Pack (Sam's Club) [Moltres, Toxtricity, Lapras, Pikachu (Day)]",
-      "market_usd": 71.48
+      "market_usd": 72.07
     },
     "30th celebration mini tin 4 pack sam s club moltres umbreon mewtwo pikachu night": {
       "display_name": "Pokémon 30th Celebration Mini Tin 4-Pack (Sam's Club) [Moltres, Umbreon, Mewtwo, Pikachu (Night)]",
-      "market_usd": 66.39
+      "market_usd": 66.61
     },
     "30th celebration mini tin day pikachu": {
       "display_name": "30th Celebration Mini Tin [Day Pikachu]",
-      "market_usd": 21.19
+      "market_usd": 20.17
     },
     "30th celebration mini tin display": {
       "display_name": "30th Celebration Mini Tin Display",
@@ -208,35 +208,35 @@
     },
     "30th celebration mini tin display case": {
       "display_name": "30th Celebration Mini Tin Display Case",
-      "market_usd": 762.52
+      "market_usd": 750.46
     },
     "30th celebration mini tin espeon": {
       "display_name": "30th Celebration Mini Tin [Espeon]",
-      "market_usd": 21.46
+      "market_usd": 21.09
     },
     "30th celebration mini tin greninja": {
       "display_name": "30th Celebration Mini Tin [Greninja]",
-      "market_usd": 21.96
+      "market_usd": 21.84
     },
     "30th celebration mini tin lapras": {
       "display_name": "30th Celebration Mini Tin [Lapras]",
-      "market_usd": 20.59
+      "market_usd": 20.41
     },
     "30th celebration mini tin mew": {
       "display_name": "30th Celebration Mini Tin [Mew]",
-      "market_usd": 20.78
+      "market_usd": 20.05
     },
     "30th celebration mini tin mewtwo": {
       "display_name": "30th Celebration Mini Tin [Mewtwo]",
-      "market_usd": 20.58
+      "market_usd": 20.32
     },
     "30th celebration mini tin moltres": {
       "display_name": "30th Celebration Mini Tin [Moltres]",
-      "market_usd": 20.47
+      "market_usd": 20.59
     },
     "30th celebration mini tin night pikachu": {
       "display_name": "30th Celebration Mini Tin [Night Pikachu]",
-      "market_usd": 21.82
+      "market_usd": 21.76
     },
     "30th celebration mini tin umbreon": {
       "display_name": "30th Celebration Mini Tin [Umbreon]",
@@ -244,47 +244,47 @@
     },
     "30th celebration mini tin zapdos": {
       "display_name": "30th Celebration Mini Tin [Zapdos]",
-      "market_usd": 21.65
+      "market_usd": 21.87
     },
     "30th celebration poster collection": {
       "display_name": "30th Celebration Poster Collection",
-      "market_usd": 29.85
+      "market_usd": 28.55
     },
     "30th celebration poster collection case": {
       "display_name": "30th Celebration Poster Collection Case",
-      "market_usd": 147.28
+      "market_usd": 148.56
     },
     "30th celebration tech sticker collection alolan exeggutor": {
       "display_name": "30th Celebration Tech Sticker Collection [Alolan Exeggutor]",
-      "market_usd": 28.22
+      "market_usd": 28.55
     },
     "30th celebration tech sticker collection case": {
       "display_name": "30th Celebration Tech Sticker Collection Case",
-      "market_usd": 370.67
+      "market_usd": 367.18
     },
     "30th celebration tech sticker collection lucario": {
       "display_name": "30th Celebration Tech Sticker Collection [Lucario]",
-      "market_usd": 31.29
+      "market_usd": 30.45
     },
     "30th celebration tech sticker collection set of 2": {
       "display_name": "30th Celebration Tech Sticker Collection [Set of 2]",
-      "market_usd": 65.15
+      "market_usd": 65.72
     },
     "30th celebration ultra premium collection case": {
       "display_name": "30th Celebration Ultra-Premium Collection Case",
-      "market_usd": 1277.46
+      "market_usd": 1276.91
     },
     "30th celebration ultra premium collection day": {
       "display_name": "30th Celebration Ultra-Premium Collection [Day]",
-      "market_usd": 326.68
+      "market_usd": 317.84
     },
     "30th celebration ultra premium collection night": {
       "display_name": "30th Celebration Ultra-Premium Collection [Night]",
-      "market_usd": 360.78
+      "market_usd": 356.31
     },
     "30th celebration ultra premium collection set day night": {
       "display_name": "30th Celebration Ultra-Premium Collection Set [Day & Night]",
-      "market_usd": 669.02
+      "market_usd": 661.83
     },
     "aaron s collection 2009 tsubasa nakamura": {
       "display_name": "Aaron's Collection - 2009 (Tsubasa Nakamura)",
@@ -296,7 +296,7 @@
     },
     "arceus v figure collection": {
       "display_name": "Arceus V Figure Collection",
-      "market_usd": 149.0
+      "market_usd": 146.96
     },
     "arceus vstar premium collection": {
       "display_name": "Arceus VSTAR Premium Collection",
@@ -304,11 +304,11 @@
     },
     "arceus vstar ultra premium collection": {
       "display_name": "Arceus VSTAR Ultra-Premium Collection",
-      "market_usd": 398.82
+      "market_usd": 399.71
     },
     "ascended heroes booster bundle": {
       "display_name": "Ascended Heroes Booster Bundle",
-      "market_usd": 82.02
+      "market_usd": 84.62
     },
     "ascended heroes booster bundle case": {
       "display_name": "Ascended Heroes Booster Bundle Case",
@@ -320,23 +320,23 @@
     },
     "ascended heroes booster pack": {
       "display_name": "Ascended Heroes Booster Pack",
-      "market_usd": 11.05
+      "market_usd": 11.02
     },
     "ascended heroes center elite trainer box exclusive": {
       "display_name": "Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive)",
-      "market_usd": 349.28
+      "market_usd": 343.04
     },
     "ascended heroes elite trainer box": {
       "display_name": "Ascended Heroes Elite Trainer Box",
-      "market_usd": 135.47
+      "market_usd": 137.82
     },
     "ascended heroes elite trainer box case": {
       "display_name": "Ascended Heroes Elite Trainer Box Case",
-      "market_usd": 1383.86
+      "market_usd": 1377.86
     },
     "ascended heroes first partners deluxe pin collection": {
       "display_name": "Ascended Heroes First Partners Deluxe Pin Collection",
-      "market_usd": 54.12
+      "market_usd": 54.1
     },
     "ascended heroes first partners deluxe pin collection case": {
       "display_name": "Ascended Heroes First Partners Deluxe Pin Collection Case",
@@ -344,7 +344,7 @@
     },
     "ascended heroes focused fighters premium collection sam s club": {
       "display_name": "Ascended Heroes Focused Fighters Premium Collection (Sam's Club)",
-      "market_usd": 172.26
+      "market_usd": 172.95
     },
     "ascended heroes mini tin clefairy chikorita": {
       "display_name": "Ascended Heroes Mini Tin [Clefairy & Chikorita]",
@@ -352,7 +352,7 @@
     },
     "ascended heroes mini tin display": {
       "display_name": "Ascended Heroes Mini Tin Display",
-      "market_usd": 229.83
+      "market_usd": 228.1
     },
     "ascended heroes mini tin display case": {
       "display_name": "Ascended Heroes Mini Tin Display Case",
@@ -376,19 +376,19 @@
     },
     "ascended heroes mini tins 5 pack": {
       "display_name": "Ascended Heroes Mini Tins 5-Pack",
-      "market_usd": 97.67
+      "market_usd": 97.61
     },
     "ascended heroes tin case": {
       "display_name": "Ascended Heroes Tin Case",
-      "market_usd": 252.9
+      "market_usd": 255.1
     },
     "ascended heroes tin mega emboar ex": {
       "display_name": "Ascended Heroes Tin [Mega Emboar ex]",
-      "market_usd": 40.05
+      "market_usd": 40.13
     },
     "ascended heroes tin mega feraligatr ex": {
       "display_name": "Ascended Heroes Tin [Mega Feraligatr ex]",
-      "market_usd": 40.11
+      "market_usd": 40.1
     },
     "ascended heroes tin mega meganium ex": {
       "display_name": "Ascended Heroes Tin [Mega Meganium ex]",
@@ -396,7 +396,7 @@
     },
     "ascended heroes tin set of 3": {
       "display_name": "Ascended Heroes Tin [Set of 3]",
-      "market_usd": 127.15
+      "market_usd": 127.55
     },
     "astral radiance 3 pack blister eevee": {
       "display_name": "Astral Radiance 3 Pack Blister [Eevee]",
@@ -412,7 +412,7 @@
     },
     "astral radiance booster box": {
       "display_name": "Astral Radiance Booster Box",
-      "market_usd": 418.31
+      "market_usd": 420.11
     },
     "astral radiance booster box case": {
       "display_name": "Astral Radiance Booster Box Case",
@@ -424,7 +424,7 @@
     },
     "astral radiance booster pack art bundle set of 5": {
       "display_name": "Astral Radiance Booster Pack Art Bundle [Set of 5]",
-      "market_usd": 55.54
+      "market_usd": 55.66
     },
     "astral radiance center elite trainer box exclusive": {
       "display_name": "Astral Radiance Pokemon Center Elite Trainer Box (Exclusive)",
@@ -452,7 +452,7 @@
     },
     "astral radiance sleeved booster pack": {
       "display_name": "Astral Radiance Sleeved Booster Pack",
-      "market_usd": 14.42
+      "market_usd": 14.56
     },
     "astral radiance sleeved booster pack art bundle set of 5": {
       "display_name": "Astral Radiance Sleeved Booster Pack Art Bundle [Set of 5]",
@@ -468,7 +468,7 @@
     },
     "basic fighting energy": {
       "display_name": "Basic Fighting Energy",
-      "market_usd": 0.63
+      "market_usd": 0.65
     },
     "basic fighting energy 006": {
       "display_name": "Basic Fighting Energy - 006",
@@ -476,15 +476,15 @@
     },
     "basic fighting energy 006 cosmos holo": {
       "display_name": "Basic Fighting Energy - 006 (Cosmos Holo)",
-      "market_usd": 0.89
+      "market_usd": 0.85
     },
     "basic fighting energy 014": {
       "display_name": "Basic Fighting Energy - 014",
-      "market_usd": 0.19
+      "market_usd": 0.18
     },
     "basic fighting energy 014 30th celebration": {
       "display_name": "Basic Fighting Energy - 014 (30th Celebration)",
-      "market_usd": 0.16
+      "market_usd": 0.18
     },
     "basic fighting energy 014 cosmos holo": {
       "display_name": "Basic Fighting Energy - 014 (Cosmos Holo)",
@@ -492,7 +492,7 @@
     },
     "basic fighting energy 022": {
       "display_name": "Basic Fighting Energy - 022",
-      "market_usd": 0.13
+      "market_usd": 0.14
     },
     "basic fighting energy 2025 yuya okita": {
       "display_name": "Basic Fighting Energy - 2025 (Yuya Okita)",
@@ -500,7 +500,7 @@
     },
     "basic fighting energy 258 198": {
       "display_name": "Basic Fighting Energy - 258/198",
-      "market_usd": 4.0
+      "market_usd": 4.05
     },
     "basic fighting energy cosmos holo": {
       "display_name": "Basic Fighting Energy (Cosmos Holo)",
@@ -508,7 +508,7 @@
     },
     "basic fighting energy cracked ice holo": {
       "display_name": "Basic Fighting Energy (Cracked Ice Holo)",
-      "market_usd": 1.55
+      "market_usd": 1.59
     },
     "basic fighting energy mee 006": {
       "display_name": "Basic Fighting Energy - MEE 006",
@@ -516,7 +516,7 @@
     },
     "basic fighting energy mee 006 cosmos holo": {
       "display_name": "Basic Fighting Energy - MEE 006 (Cosmos Holo)",
-      "market_usd": 0.7
+      "market_usd": 0.69
     },
     "battle styles 3 pack blister eevee": {
       "display_name": "Battle Styles 3 Pack Blister [Eevee]",
@@ -528,7 +528,7 @@
     },
     "battle styles booster box": {
       "display_name": "Battle Styles Booster Box",
-      "market_usd": 276.22
+      "market_usd": 276.55
     },
     "battle styles booster box case": {
       "display_name": "Battle Styles Booster Box Case",
@@ -540,11 +540,11 @@
     },
     "battle styles booster pack art bundle set of 4": {
       "display_name": "Battle Styles Booster Pack Art Bundle [Set of 4]",
-      "market_usd": 46.63
+      "market_usd": 46.67
     },
     "battle styles elite trainer box rapid strike urshifu blue": {
       "display_name": "Battle Styles Elite Trainer Box [Rapid Strike Urshifu] (Blue)",
-      "market_usd": 124.55
+      "market_usd": 123.95
     },
     "battle styles elite trainer box set of 2": {
       "display_name": "Battle Styles Elite Trainer Box [Set of 2]",
@@ -568,7 +568,7 @@
     },
     "battle styles sleeved booster pack art bundle set of 4": {
       "display_name": "Battle Styles Sleeved Booster Pack Art Bundle [Set of 4]",
-      "market_usd": 46.66
+      "market_usd": 47.51
     },
     "bebe s search 2009 jason martinez": {
       "display_name": "Bebe's Search - 2009 (Jason Martinez)",
@@ -576,7 +576,7 @@
     },
     "black bolt binder collection": {
       "display_name": "Black Bolt Binder Collection",
-      "market_usd": 84.55
+      "market_usd": 84.51
     },
     "black bolt binder unova poster collection sam s club": {
       "display_name": "Black Bolt Binder & Unova Poster Collection (Sam's Club)",
@@ -596,7 +596,7 @@
     },
     "black bolt booster pack": {
       "display_name": "Black Bolt Booster Pack",
-      "market_usd": 9.85
+      "market_usd": 9.83
     },
     "black bolt center elite trainer box exclusive": {
       "display_name": "Black Bolt Pokemon Center Elite Trainer Box (Exclusive)",
@@ -604,7 +604,7 @@
     },
     "black bolt elite trainer box": {
       "display_name": "Black Bolt Elite Trainer Box",
-      "market_usd": 170.33
+      "market_usd": 169.53
     },
     "black bolt elite trainer box case": {
       "display_name": "Black Bolt Elite Trainer Box Case",
@@ -612,11 +612,11 @@
     },
     "black bolt tech sticker collection": {
       "display_name": "Black Bolt Tech Sticker Collection",
-      "market_usd": 48.15
+      "market_usd": 48.19
     },
     "blooming waters premium collection": {
       "display_name": "Blooming Waters Premium Collection",
-      "market_usd": 317.87
+      "market_usd": 318.31
     },
     "brilliant stars 3 pack blister glaceon": {
       "display_name": "Brilliant Stars 3 Pack Blister [Glaceon]",
@@ -624,11 +624,11 @@
     },
     "brilliant stars 3 pack blister leafeon": {
       "display_name": "Brilliant Stars 3 Pack Blister [Leafeon]",
-      "market_usd": 59.5
+      "market_usd": 59.52
     },
     "brilliant stars booster box": {
       "display_name": "Brilliant Stars Booster Box",
-      "market_usd": 648.15
+      "market_usd": 649.19
     },
     "brilliant stars booster box case": {
       "display_name": "Brilliant Stars Booster Box Case",
@@ -636,7 +636,7 @@
     },
     "brilliant stars booster pack": {
       "display_name": "Brilliant Stars Booster Pack",
-      "market_usd": 15.65
+      "market_usd": 15.68
     },
     "brilliant stars booster pack art bundle set of 4": {
       "display_name": "Brilliant Stars Booster Pack Art Bundle [Set of 4]",
@@ -644,7 +644,7 @@
     },
     "brilliant stars center elite trainer box exclusive": {
       "display_name": "Brilliant Stars Pokemon Center Elite Trainer Box (Exclusive)",
-      "market_usd": 243.01
+      "market_usd": 242.83
     },
     "brilliant stars center elite trainer box exclusive case": {
       "display_name": "Brilliant Stars Pokemon Center Elite Trainer Box (Exclusive) Case",
@@ -656,7 +656,7 @@
     },
     "brilliant stars elite trainer box case": {
       "display_name": "Brilliant Stars Elite Trainer Box Case",
-      "market_usd": 1816.32
+      "market_usd": 1853.34
     },
     "brilliant stars single pack blister eevee": {
       "display_name": "Brilliant Stars Single Pack Blister [Eevee]",
@@ -684,7 +684,7 @@
     },
     "brock s scouting 179 159": {
       "display_name": "Brock's Scouting - 179/159",
-      "market_usd": 1.5
+      "market_usd": 1.82
     },
     "brock s scouting 2025 jose cruz galindo resendiz": {
       "display_name": "Brock's Scouting - 2025 (Jose Cruz Galindo-Resendiz)",
@@ -697,6 +697,34 @@
     "broken time space 2009 jason martinez": {
       "display_name": "Broken Time-Space - 2009 (Jason Martinez)",
       "market_usd": 0.97
+    },
+    "burning shadows 3 pack blister alolan meowth": {
+      "display_name": "Burning Shadows 3 Pack Blister [Alolan Meowth]",
+      "market_usd": 121.0
+    },
+    "burning shadows 3 pack blister cosmog": {
+      "display_name": "Burning Shadows 3 Pack Blister [Cosmog]",
+      "market_usd": 129.99
+    },
+    "burning shadows booster box": {
+      "display_name": "Burning Shadows Booster Box",
+      "market_usd": 1324.6
+    },
+    "burning shadows booster pack": {
+      "display_name": "Burning Shadows Booster Pack",
+      "market_usd": 34.21
+    },
+    "burning shadows booster pack art bundle set of 4": {
+      "display_name": "Burning Shadows Booster Pack Art Bundle [Set of 4]",
+      "market_usd": 123.3
+    },
+    "burning shadows elite trainer box": {
+      "display_name": "Burning Shadows Elite Trainer Box",
+      "market_usd": 379.27
+    },
+    "burning shadows sleeved booster pack": {
+      "display_name": "Burning Shadows Sleeved Booster Pack",
+      "market_usd": 36.98
     },
     "bursting balloon 2016 cody walinski": {
       "display_name": "Bursting Balloon - 2016 (Cody Walinski)",
@@ -716,7 +744,7 @@
     },
     "celebrations center elite trainer box exclusive": {
       "display_name": "Celebrations Pokemon Center Elite Trainer Box (Exclusive)",
-      "market_usd": 452.57
+      "market_usd": 450.57
     },
     "celebrations collection case": {
       "display_name": "Celebrations Collection Case",
@@ -724,7 +752,7 @@
     },
     "celebrations collection dark sylveon v": {
       "display_name": "Celebrations Collection [Dark Sylveon V]",
-      "market_usd": 159.37
+      "market_usd": 156.54
     },
     "celebrations collection dragapult prime": {
       "display_name": "Celebrations Collection [Dragapult Prime]",
@@ -732,7 +760,7 @@
     },
     "celebrations collection lance s charizard v": {
       "display_name": "Celebrations Collection [Lance's Charizard V]",
-      "market_usd": 128.75
+      "market_usd": 127.39
     },
     "celebrations deluxe pin collection zacian lv x": {
       "display_name": "Celebrations Deluxe Pin Collection [Zacian LV. X]",
@@ -740,7 +768,7 @@
     },
     "celebrations elite trainer box": {
       "display_name": "Celebrations Elite Trainer Box",
-      "market_usd": 305.18
+      "market_usd": 306.88
     },
     "celebrations elite trainer box case": {
       "display_name": "Celebrations Elite Trainer Box Case",
@@ -748,11 +776,11 @@
     },
     "celebrations international tin dark sylveon v": {
       "display_name": "Pokemon Celebrations International Tin [Dark Sylveon V]",
-      "market_usd": 110.49
+      "market_usd": 110.59
     },
     "celebrations international tin lance s charizard v": {
       "display_name": "Pokemon Celebrations International Tin [Lance's Charizard V]",
-      "market_usd": 109.09
+      "market_usd": 109.79
     },
     "celebrations mini tin display": {
       "display_name": "Celebrations Mini Tin Display",
@@ -908,7 +936,7 @@
     },
     "chaos rising booster box": {
       "display_name": "Chaos Rising Booster Box",
-      "market_usd": 172.76
+      "market_usd": 174.6
     },
     "chaos rising booster box case": {
       "display_name": "Chaos Rising Booster Box Case",
@@ -916,7 +944,7 @@
     },
     "chaos rising booster bundle": {
       "display_name": "Chaos Rising Booster Bundle",
-      "market_usd": 36.3
+      "market_usd": 36.49
     },
     "chaos rising booster bundle case": {
       "display_name": "Chaos Rising Booster Bundle Case",
@@ -924,7 +952,7 @@
     },
     "chaos rising booster pack": {
       "display_name": "Chaos Rising Booster Pack",
-      "market_usd": 5.84
+      "market_usd": 5.83
     },
     "chaos rising booster pack art bundle set of 4": {
       "display_name": "Chaos Rising Booster Pack Art Bundle [Set of 4]",
@@ -932,11 +960,11 @@
     },
     "chaos rising center elite trainer box": {
       "display_name": "Chaos Rising Pokemon Center Elite Trainer Box",
-      "market_usd": 115.8
+      "market_usd": 116.23
     },
     "chaos rising elite trainer box": {
       "display_name": "Chaos Rising Elite Trainer Box",
-      "market_usd": 76.55
+      "market_usd": 73.8
     },
     "chaos rising elite trainer box case": {
       "display_name": "Chaos Rising Elite Trainer Box Case",
@@ -948,7 +976,7 @@
     },
     "chaos rising premium checklane blister pawmot line": {
       "display_name": "Chaos Rising Premium Checklane Blister [Pawmot Line]",
-      "market_usd": 13.67
+      "market_usd": 13.74
     },
     "chaos rising single pack blister reshiram moltres": {
       "display_name": "Chaos Rising Single Pack Blister [Reshiram/Moltres]",
@@ -956,7 +984,7 @@
     },
     "chaos rising single pack blister toxel": {
       "display_name": "Chaos Rising Single Pack Blister [Toxel]",
-      "market_usd": 5.87
+      "market_usd": 5.91
     },
     "chaos rising single pack blister zacian mimikyu": {
       "display_name": "Chaos Rising Single Pack Blister [Zacian/Mimikyu]",
@@ -964,11 +992,15 @@
     },
     "chaos rising sleeved booster pack": {
       "display_name": "Chaos Rising Sleeved Booster Pack",
-      "market_usd": 5.99
+      "market_usd": 6.0
     },
     "chaos rising sleeved booster pack art bundle set of 4": {
       "display_name": "Chaos Rising Sleeved Booster Pack Art Bundle [Set of 4]",
       "market_usd": 24.18
+    },
+    "charizard gx premium collection": {
+      "display_name": "Charizard GX Premium Collection",
+      "market_usd": 699.99
     },
     "charmander sidekick collection": {
       "display_name": "Charmander Sidekick Collection",
@@ -980,11 +1012,11 @@
     },
     "chilling reign 3 pack blister eevee": {
       "display_name": "Chilling Reign 3 Pack Blister [Eevee]",
-      "market_usd": 62.56
+      "market_usd": 62.6
     },
     "chilling reign 3 pack blister snorlax": {
       "display_name": "Chilling Reign 3 Pack Blister [Snorlax]",
-      "market_usd": 66.07
+      "market_usd": 66.34
     },
     "chilling reign booster box": {
       "display_name": "Chilling Reign Booster Box",
@@ -996,7 +1028,7 @@
     },
     "chilling reign booster pack": {
       "display_name": "Chilling Reign Booster Pack",
-      "market_usd": 12.53
+      "market_usd": 12.56
     },
     "chilling reign booster pack art bundle set of 5": {
       "display_name": "Chilling Reign Booster Pack Art Bundle [Set of 5]",
@@ -1028,7 +1060,7 @@
     },
     "chilling reign single pack blister morpeko": {
       "display_name": "Chilling Reign Single Pack Blister [Morpeko]",
-      "market_usd": 22.83
+      "market_usd": 22.84
     },
     "chilling reign single pack blister phanpy": {
       "display_name": "Chilling Reign Single Pack Blister [Phanpy]",
@@ -1092,15 +1124,15 @@
     },
     "code card 30th celebration mini tin digital bundle": {
       "display_name": "Code Card - 30th Celebration Mini Tin digital bundle",
-      "market_usd": 0.1
+      "market_usd": 0.11
     },
     "code card 30th celebration ultra premium collection day": {
       "display_name": "Code Card - 30th Celebration Ultra-Premium Collection - Day",
-      "market_usd": 0.8
+      "market_usd": 0.79
     },
     "code card 30th celebration ultra premium collection night": {
       "display_name": "Code Card - 30th Celebration Ultra-Premium Collection - Night",
-      "market_usd": 0.54
+      "market_usd": 0.52
     },
     "code card arceus v figure collection": {
       "display_name": "Code Card - Arceus V Figure Collection",
@@ -1108,7 +1140,7 @@
     },
     "code card ascended heroes booster pack": {
       "display_name": "Code Card - Ascended Heroes Booster Pack",
-      "market_usd": 0.04
+      "market_usd": 0.05
     },
     "code card ascended heroes center elite trainer box digital bundle": {
       "display_name": "Code Card - Ascended Heroes Pokemon Center Elite Trainer Box digital bundle",
@@ -1210,6 +1242,22 @@
       "display_name": "Code Card - Brilliant Stars Single Pack Blister [Flapple]",
       "market_usd": 0.05
     },
+    "code card burning shadows booster pack": {
+      "display_name": "Code Card - Burning Shadows Booster Pack",
+      "market_usd": 0.03
+    },
+    "code card burning shadows elite trainer box": {
+      "display_name": "Code Card - Burning Shadows Elite Trainer Box",
+      "market_usd": 0.5
+    },
+    "code card burning shadows single pack blister jangmo o": {
+      "display_name": "Code Card - Burning Shadows Single Pack Blister [Jangmo-o]",
+      "market_usd": 0.17
+    },
+    "code card burning shadows single pack blister komala": {
+      "display_name": "Code Card - Burning Shadows Single Pack Blister [Komala]",
+      "market_usd": 0.35
+    },
     "code card celebrations booster pack": {
       "display_name": "Code Card - Celebrations Booster Pack",
       "market_usd": 0.19
@@ -1296,7 +1344,7 @@
     },
     "code card chaos rising booster pack": {
       "display_name": "Code Card - Chaos Rising Booster Pack",
-      "market_usd": 0.02
+      "market_usd": 0.03
     },
     "code card chaos rising center elite trainer box digital bundle": {
       "display_name": "Code Card - Chaos Rising Pokemon Center Elite Trainer Box Digital Bundle",
@@ -1397,6 +1445,10 @@
     "code card darkness ablaze elite trainer box": {
       "display_name": "Code Card - Darkness Ablaze Elite Trainer Box",
       "market_usd": 0.25
+    },
+    "code card darkness ablaze premium checklane blister grimmsnarl": {
+      "display_name": "Code Card - Darkness Ablaze Premium Checklane Blister [Grimmsnarl]",
+      "market_usd": 0.05
     },
     "code card darkness ablaze single pack blister hatenna": {
       "display_name": "Code Card - Darkness Ablaze Single Pack Blister [Hatenna]",
@@ -1598,6 +1650,10 @@
       "display_name": "Code Card - Pokemon GO Tin [Snorlax]",
       "market_usd": 0.1
     },
+    "code card guardians rising booster pack": {
+      "display_name": "Code Card - Guardians Rising Booster Pack",
+      "market_usd": 0.06
+    },
     "code card heavy hitters premium collection": {
       "display_name": "Code Card - Heavy Hitters Premium Collection",
       "market_usd": 0.07
@@ -1636,6 +1692,10 @@
     },
     "code card hisuian zoroark vstar premium collection": {
       "display_name": "Code Card - Hisuian Zoroark VSTAR Premium Collection",
+      "market_usd": 0.25
+    },
+    "code card island guardians tin tapu koko gx": {
+      "display_name": "Code Card - Island Guardians Tin [Tapu Koko GX]",
       "market_usd": 0.25
     },
     "code card journey together 3 pack blister scrafty": {
@@ -1722,6 +1782,10 @@
       "display_name": "Code Card - Mewtwo V-UNION Special Collection",
       "market_usd": 5.44
     },
+    "code card mimikyu pin collection": {
+      "display_name": "Code Card - Mimikyu Pin Collection",
+      "market_usd": 1.0
+    },
     "code card mimikyu sidekick collection": {
       "display_name": "Code Card - Mimikyu Sidekick Collection",
       "market_usd": 4.45
@@ -1733,6 +1797,14 @@
     "code card morpeko v union playmat premium collection": {
       "display_name": "Code Card - Morpeko V-UNION Playmat Premium Collection",
       "market_usd": 0.09
+    },
+    "code card mysterious powers tin ho oh gx": {
+      "display_name": "Code Card - Mysterious Powers Tin [Ho-Oh GX]",
+      "market_usd": 0.4
+    },
+    "code card mysterious powers tin marshadow gx": {
+      "display_name": "Code Card - Mysterious Powers Tin [Marshadow GX]",
+      "market_usd": 0.39
     },
     "code card obsidian flames 3 pack blister eevee": {
       "display_name": "Code Card - Obsidian Flames 3 Pack Blister [Eevee]",
@@ -1976,7 +2048,7 @@
     },
     "code card prismatic evolutions elite trainer box": {
       "display_name": "Code Card - Prismatic Evolutions Elite Trainer Box",
-      "market_usd": 0.09
+      "market_usd": 0.1
     },
     "code card prismatic evolutions poster collection": {
       "display_name": "Code Card - Prismatic Evolutions Poster Collection",
@@ -1989,6 +2061,10 @@
     "code card prismatic evolutions tech sticker collection glaceon": {
       "display_name": "Code Card - Prismatic Evolutions Tech Sticker Collection [Glaceon]",
       "market_usd": 0.07
+    },
+    "code card rebel clash 3 pack blister rayquaza": {
+      "display_name": "Code Card - Rebel Clash 3 Pack Blister [Rayquaza]",
+      "market_usd": 0.25
     },
     "code card rebel clash booster pack": {
       "display_name": "Code Card - Rebel Clash Booster Pack",
@@ -2082,6 +2158,30 @@
       "display_name": "Code Card - Shining Fates V Tin [Eldegoss V]",
       "market_usd": 0.08
     },
+    "code card shining legends booster pack": {
+      "display_name": "Code Card - Shining Legends Booster Pack",
+      "market_usd": 0.09
+    },
+    "code card shining legends figure collection shiny darkrai gx": {
+      "display_name": "Code Card - Shining Legends Figure Collection: Shiny Darkrai GX",
+      "market_usd": 2.48
+    },
+    "code card shining legends pin collection marshadow": {
+      "display_name": "Code Card - Shining Legends Pin Collection: Marshadow",
+      "market_usd": 0.2
+    },
+    "code card shining legends pin collection zoroark": {
+      "display_name": "Code Card - Shining Legends Pin Collection: Zoroark",
+      "market_usd": 0.2
+    },
+    "code card shining legends special collection raichu gx": {
+      "display_name": "Code Card - Shining Legends Special Collection: Raichu GX",
+      "market_usd": 0.15
+    },
+    "code card shining legends super premium collection ho oh gx": {
+      "display_name": "Code Card - Shining Legends Super-Premium Collection [Ho-Oh GX]",
+      "market_usd": 1.0
+    },
     "code card shrouded fable 3 pack blister pecharunt": {
       "display_name": "Code Card - Shrouded Fable 3 Pack Blister [Pecharunt]",
       "market_usd": 0.07
@@ -2166,6 +2266,14 @@
       "display_name": "Code Card - Summer 2023 Collector's Chest Tin",
       "market_usd": 0.08
     },
+    "code card sun and moon booster pack": {
+      "display_name": "Code Card - Sun and Moon Booster Pack",
+      "market_usd": 0.04
+    },
+    "code card sun moon elite trainer box": {
+      "display_name": "Code Card - Sun & Moon Elite Trainer Box",
+      "market_usd": 0.24
+    },
     "code card surging spark elite trainer box": {
       "display_name": "Code Card - Surging Spark Elite Trainer Box",
       "market_usd": 0.11
@@ -2204,7 +2312,7 @@
     },
     "code card sv05 temporal forces booster pack": {
       "display_name": "Code Card - SV05: Temporal Forces Booster Pack",
-      "market_usd": 0.04
+      "market_usd": 0.05
     },
     "code card sword shield 3 pack blister morpeko": {
       "display_name": "Code Card - Sword & Shield 3 Pack Blister [Morpeko]",
@@ -2237,6 +2345,14 @@
     "code card tag team tin pikachu zekrom gx": {
       "display_name": "Code Card - TAG TEAM Tin [Pikachu & Zekrom GX]",
       "market_usd": 2.99
+    },
+    "code card tapu koko figure collection": {
+      "display_name": "Code Card - Tapu Koko Figure Collection",
+      "market_usd": 1.0
+    },
+    "code card team up booster pack": {
+      "display_name": "Code Card - Team Up Booster Pack",
+      "market_usd": 0.2
     },
     "code card team up elite trainer box": {
       "display_name": "Code Card - Team Up Elite Trainer Box",
@@ -2301,6 +2417,10 @@
     "code card ultra prism booster pack": {
       "display_name": "Code Card - Ultra Prism Booster Pack",
       "market_usd": 0.08
+    },
+    "code card umbreon gx premium collection": {
+      "display_name": "Code Card - Umbreon GX Premium Collection",
+      "market_usd": 2.0
     },
     "code card unbroken bonds booster pack": {
       "display_name": "Code Card - Unbroken Bonds Booster Pack",
@@ -2404,11 +2524,11 @@
     },
     "costco 30th celebration 2 pack trainer box and booster bundle": {
       "display_name": "Costco Pokemon 30th Celebration 2-Pack Trainer Box and Booster Bundle",
-      "market_usd": 176.18
+      "market_usd": 177.03
     },
     "costco 30th celebration figure collection set of 2": {
       "display_name": "Costco 30th Celebration Figure Collection [Set of 2]",
-      "market_usd": 107.49
+      "market_usd": 108.65
     },
     "crimson invasion booster box": {
       "display_name": "Crimson Invasion Booster Box",
@@ -2416,7 +2536,7 @@
     },
     "crimson invasion booster pack": {
       "display_name": "Crimson Invasion Booster Pack",
-      "market_usd": 22.19
+      "market_usd": 21.95
     },
     "crimson invasion booster pack art bundle set of 4": {
       "display_name": "Crimson Invasion Booster Pack Art Bundle [Set of 4]",
@@ -2492,7 +2612,7 @@
     },
     "crown zenith mini tin marnie morpeko": {
       "display_name": "Crown Zenith Mini Tin [Marnie & Morpeko]",
-      "market_usd": 74.64
+      "market_usd": 74.6
     },
     "crown zenith mini tin set of 5": {
       "display_name": "Crown Zenith Mini Tin [Set of 5]",
@@ -2501,10 +2621,6 @@
     "crown zenith mini tin sonia yamper": {
       "display_name": "Crown Zenith Mini Tin [Sonia & Yamper]",
       "market_usd": 64.46
-    },
-    "crown zenith pin collection case": {
-      "display_name": "Crown Zenith Pin Collection Case",
-      "market_usd": 949.0
     },
     "crown zenith pin collection cinderace": {
       "display_name": "Crown Zenith Pin Collection [Cinderace]",
@@ -2552,7 +2668,7 @@
     },
     "crown zenith tin galarian moltres": {
       "display_name": "Crown Zenith Tin [Galarian Moltres]",
-      "market_usd": 158.01
+      "market_usd": 158.17
     },
     "crown zenith tin galarian moltres international version": {
       "display_name": "Crown Zenith Tin [Galarian Moltres] (International Version)",
@@ -2568,7 +2684,7 @@
     },
     "crown zenith tin set of 3": {
       "display_name": "Crown Zenith Tin [Set of 3]",
-      "market_usd": 446.56
+      "market_usd": 447.97
     },
     "crown zenith tin set of 3 international version": {
       "display_name": "Crown Zenith Tin [Set of 3] (International Version)",
@@ -2580,7 +2696,7 @@
     },
     "darkness ablaze booster box": {
       "display_name": "Darkness Ablaze Booster Box",
-      "market_usd": 349.4
+      "market_usd": 348.52
     },
     "darkness ablaze booster box case": {
       "display_name": "Darkness Ablaze Booster Box Case",
@@ -2624,15 +2740,15 @@
     },
     "delta reign booster box": {
       "display_name": "Delta Reign Booster Box",
-      "market_usd": 177.41
+      "market_usd": 179.96
     },
     "delta reign booster box case": {
       "display_name": "Delta Reign Booster Box Case",
-      "market_usd": 992.01
+      "market_usd": 1002.27
     },
     "delta reign booster bundle": {
       "display_name": "Delta Reign Booster Bundle",
-      "market_usd": 42.74
+      "market_usd": 42.06
     },
     "delta reign booster bundle case": {
       "display_name": "Delta Reign Booster Bundle Case",
@@ -2640,7 +2756,7 @@
     },
     "delta reign booster pack": {
       "display_name": "Delta Reign Booster Pack",
-      "market_usd": 5.7
+      "market_usd": 5.87
     },
     "delta reign booster pack art bundle set of 4": {
       "display_name": "Delta Reign Booster Pack Art Bundle [Set of 4]",
@@ -2648,19 +2764,19 @@
     },
     "delta reign center elite trainer box exclusive": {
       "display_name": "Delta Reign Pokemon Center Elite Trainer Box (Exclusive)",
-      "market_usd": 157.71
+      "market_usd": 157.9
     },
     "delta reign elite trainer box": {
       "display_name": "Delta Reign Elite Trainer Box",
-      "market_usd": 79.62
+      "market_usd": 79.37
     },
     "delta reign elite trainer box case": {
       "display_name": "Delta Reign Elite Trainer Box Case",
-      "market_usd": 612.3
+      "market_usd": 616.94
     },
     "delta reign premium checklane blister ampharos line": {
       "display_name": "Delta Reign Premium Checklane Blister [Ampharos Line]",
-      "market_usd": 21.19
+      "market_usd": 21.47
     },
     "delta reign premium checklane blister delphox line": {
       "display_name": "Delta Reign Premium Checklane Blister [Delphox Line]",
@@ -2668,23 +2784,23 @@
     },
     "delta reign single pack blister spritzee": {
       "display_name": "Delta Reign Single Pack Blister [Spritzee]",
-      "market_usd": 7.29
+      "market_usd": 7.34
     },
     "delta reign single pack blister target exclusive keldeo": {
       "display_name": "Delta Reign Single Pack Blister (Target Exclusive) [Keldeo]",
-      "market_usd": 14.01
+      "market_usd": 14.02
     },
     "delta reign single pack blister target exclusive xerneas": {
       "display_name": "Delta Reign Single Pack Blister (Target Exclusive) [Xerneas]",
-      "market_usd": 16.68
+      "market_usd": 16.84
     },
     "delta reign sleeved booster pack": {
       "display_name": "Delta Reign Sleeved Booster Pack",
-      "market_usd": 6.61
+      "market_usd": 6.69
     },
     "delta reign sleeved booster pack art bundle set of 4": {
       "display_name": "Delta Reign Sleeved Booster Pack Art Bundle [Set of 4]",
-      "market_usd": 25.05
+      "market_usd": 24.91
     },
     "destined rivals 3 pack blister kangaskhan": {
       "display_name": "Destined Rivals 3 Pack Blister [Kangaskhan]",
@@ -2696,19 +2812,19 @@
     },
     "destined rivals 3 pack blister zebstrika": {
       "display_name": "Destined Rivals 3 Pack Blister [Zebstrika]",
-      "market_usd": 26.6
+      "market_usd": 26.5
     },
     "destined rivals booster box": {
       "display_name": "Destined Rivals Booster Box",
-      "market_usd": 368.85
+      "market_usd": 368.33
     },
     "destined rivals booster box case": {
       "display_name": "Destined Rivals Booster Box Case",
-      "market_usd": 2285.31
+      "market_usd": 2268.55
     },
     "destined rivals booster bundle": {
       "display_name": "Destined Rivals Booster Bundle",
-      "market_usd": 68.03
+      "market_usd": 67.67
     },
     "destined rivals booster bundle case": {
       "display_name": "Destined Rivals Booster Bundle Case",
@@ -2716,7 +2832,7 @@
     },
     "destined rivals booster pack": {
       "display_name": "Destined Rivals Booster Pack",
-      "market_usd": 8.21
+      "market_usd": 8.3
     },
     "destined rivals booster pack art bundle set of 4": {
       "display_name": "Destined Rivals Booster Pack Art Bundle [Set of 4]",
@@ -2724,7 +2840,7 @@
     },
     "destined rivals build battle box": {
       "display_name": "Destined Rivals Build & Battle Box",
-      "market_usd": 66.51
+      "market_usd": 66.67
     },
     "destined rivals build battle box display": {
       "display_name": "Destined Rivals Build & Battle Box Display",
@@ -2736,7 +2852,7 @@
     },
     "destined rivals elite trainer box": {
       "display_name": "Destined Rivals Elite Trainer Box",
-      "market_usd": 113.82
+      "market_usd": 112.29
     },
     "destined rivals elite trainer box case": {
       "display_name": "Destined Rivals Elite Trainer Box Case",
@@ -2768,7 +2884,7 @@
     },
     "destined rivals single pack blister eevee": {
       "display_name": "Destined Rivals Single Pack Blister [Eevee]",
-      "market_usd": 15.05
+      "market_usd": 14.76
     },
     "destined rivals single pack blister zarude": {
       "display_name": "Destined Rivals Single Pack Blister [Zarude]",
@@ -2780,11 +2896,11 @@
     },
     "destined rivals sleeved booster pack": {
       "display_name": "Destined Rivals Sleeved Booster Pack",
-      "market_usd": 10.35
+      "market_usd": 10.33
     },
     "destined rivals sleeved booster pack art bundle set of 4": {
       "display_name": "Destined Rivals Sleeved Booster Pack Art Bundle [Set of 4]",
-      "market_usd": 39.83
+      "market_usd": 40.11
     },
     "detective pikachu booster pack": {
       "display_name": "Detective Pikachu Booster Pack",
@@ -2824,7 +2940,7 @@
     },
     "dratini": {
       "display_name": "Dratini",
-      "market_usd": 0.15
+      "market_usd": 0.23
     },
     "dratini 116": {
       "display_name": "Dratini (116)",
@@ -2836,7 +2952,7 @@
     },
     "dratini 147": {
       "display_name": "Dratini (147)",
-      "market_usd": 0.34
+      "market_usd": 0.33
     },
     "dratini 148": {
       "display_name": "Dratini (148)",
@@ -2856,7 +2972,7 @@
     },
     "dratini 9 12": {
       "display_name": "Dratini - 9/12",
-      "market_usd": 14.22
+      "market_usd": 14.37
     },
     "dratini energy symbol pattern": {
       "display_name": "Dratini (Energy Symbol Pattern)",
@@ -2864,7 +2980,7 @@
     },
     "dratini love ball": {
       "display_name": "Dratini (Love Ball)",
-      "market_usd": 0.25
+      "market_usd": 0.26
     },
     "eternatus vmax premium collection": {
       "display_name": "Eternatus VMAX Premium Collection",
@@ -2896,7 +3012,7 @@
     },
     "evolving skies booster pack": {
       "display_name": "Evolving Skies Booster Pack",
-      "market_usd": 44.18
+      "market_usd": 43.85
     },
     "evolving skies booster pack art bundle set of 4": {
       "display_name": "Evolving Skies Booster Pack Art Bundle [Set of 4]",
@@ -2948,7 +3064,7 @@
     },
     "evolving skies sleeved booster pack art bundle set of 4": {
       "display_name": "Evolving Skies Sleeved Booster Pack Art Bundle [Set of 4]",
-      "market_usd": 239.98
+      "market_usd": 239.82
     },
     "evolving skies sleeved booster pack bundle set of 8": {
       "display_name": "Evolving Skies Sleeved Booster Pack Bundle [Set of 8]",
@@ -2960,19 +3076,19 @@
     },
     "fantina": {
       "display_name": "Fantina",
-      "market_usd": 0.1
+      "market_usd": 0.09
     },
     "fantina full art": {
       "display_name": "Fantina (Full Art)",
-      "market_usd": 2.54
+      "market_usd": 2.56
     },
     "fantina secret": {
       "display_name": "Fantina (Secret)",
-      "market_usd": 3.81
+      "market_usd": 3.84
     },
     "fighting au lait": {
       "display_name": "Fighting Au Lait",
-      "market_usd": 0.12
+      "market_usd": 0.13
     },
     "fighting au lait 181 193": {
       "display_name": "Fighting Au Lait - 181/193",
@@ -2981,6 +3097,22 @@
     "fighting energy": {
       "display_name": "Fighting Energy",
       "market_usd": 0.19
+    },
+    "fighting energy 10": {
+      "display_name": "Fighting Energy (#10)",
+      "market_usd": 0.1
+    },
+    "fighting energy 17": {
+      "display_name": "Fighting Energy (#17)",
+      "market_usd": 0.11
+    },
+    "fighting energy 2": {
+      "display_name": "Fighting Energy (#2)",
+      "market_usd": 0.12
+    },
+    "fighting energy 20": {
+      "display_name": "Fighting Energy (#20)",
+      "market_usd": 0.15
     },
     "fighting energy 2004 tsuguyoshi yamato": {
       "display_name": "Fighting Energy - 2004 (Tsuguyoshi Yamato)",
@@ -3012,7 +3144,7 @@
     },
     "fighting energy 2011 ross cawthon": {
       "display_name": "Fighting Energy - 2011 (Ross Cawthon)",
-      "market_usd": 0.8
+      "market_usd": 0.7
     },
     "fighting energy 2012 shuto itagaki": {
       "display_name": "Fighting Energy - 2012 (Shuto Itagaki)",
@@ -3030,13 +3162,17 @@
       "display_name": "Fighting Energy - 2015 (Rowan Stavenow)",
       "market_usd": 0.39
     },
+    "fighting energy 2017 unnumbered": {
+      "display_name": "Fighting Energy (2017 Unnumbered)",
+      "market_usd": 0.16
+    },
     "fighting energy 2018 naohito inoue": {
       "display_name": "Fighting Energy - 2018 (Naohito Inoue)",
       "market_usd": 0.35
     },
     "fighting energy 2019 unnumbered": {
       "display_name": "Fighting Energy (2019 Unnumbered)",
-      "market_usd": 0.17
+      "market_usd": 0.19
     },
     "fighting energy 2022 ondrej skubal": {
       "display_name": "Fighting Energy - 2022 (Ondrej Skubal)",
@@ -3049,6 +3185,42 @@
     "fighting energy 2022 unnumbered": {
       "display_name": "Fighting Energy (2022 Unnumbered)",
       "market_usd": 0.14
+    },
+    "fighting energy 24": {
+      "display_name": "Fighting Energy (#24)",
+      "market_usd": 0.13
+    },
+    "fighting energy 26": {
+      "display_name": "Fighting Energy (#26)",
+      "market_usd": 0.13
+    },
+    "fighting energy 28": {
+      "display_name": "Fighting Energy (#28)",
+      "market_usd": 0.13
+    },
+    "fighting energy 3": {
+      "display_name": "Fighting Energy (#3)",
+      "market_usd": 0.12
+    },
+    "fighting energy 5": {
+      "display_name": "Fighting Energy (#5)",
+      "market_usd": 0.15
+    },
+    "fighting energy 6": {
+      "display_name": "Fighting Energy (#6)",
+      "market_usd": 0.18
+    },
+    "fighting energy 7": {
+      "display_name": "Fighting Energy (#7)",
+      "market_usd": 0.12
+    },
+    "fighting energy 8": {
+      "display_name": "Fighting Energy (#8)",
+      "market_usd": 0.15
+    },
+    "fighting energy 9": {
+      "display_name": "Fighting Energy (#9)",
+      "market_usd": 0.16
     },
     "fighting energy prize pack series 1": {
       "display_name": "Fighting Energy (Prize Pack Series 1)",
@@ -3064,11 +3236,11 @@
     },
     "fighting energy secret": {
       "display_name": "Fighting Energy (Secret)",
-      "market_usd": 8.82
+      "market_usd": 26.1
     },
     "fighting energy texture full art": {
       "display_name": "Fighting Energy (Texture Full Art)",
-      "market_usd": 2.65
+      "market_usd": 2.66
     },
     "fighting fury belt 2016 shunto sadahiro": {
       "display_name": "Fighting Fury Belt - 2016 (Shunto Sadahiro)",
@@ -3080,7 +3252,7 @@
     },
     "fighting gong": {
       "display_name": "Fighting Gong",
-      "market_usd": 0.2
+      "market_usd": 0.18
     },
     "fighting gong 116 132": {
       "display_name": "Fighting Gong - 116/132",
@@ -3092,7 +3264,7 @@
     },
     "fighting gong 168 132": {
       "display_name": "Fighting Gong - 168/132",
-      "market_usd": 2.01
+      "market_usd": 2.17
     },
     "fighting memory": {
       "display_name": "Fighting Memory",
@@ -3108,15 +3280,15 @@
     },
     "first partner collection 2026 series 1 booster pack": {
       "display_name": "First Partner Collection 2026 Series 1 Booster Pack",
-      "market_usd": 38.26
+      "market_usd": 38.02
     },
     "first partner collection 2026 series 2 booster pack": {
       "display_name": "First Partner Collection 2026 Series 2 Booster Pack",
-      "market_usd": 15.59
+      "market_usd": 15.48
     },
     "first partner collection 2026 series 3 booster pack": {
       "display_name": "First Partner Collection 2026 Series 3 Booster Pack",
-      "market_usd": 14.12
+      "market_usd": 14.0
     },
     "first partner illustration collection case series 1": {
       "display_name": "First Partner Illustration Collection Case (Series 1)",
@@ -3128,19 +3300,19 @@
     },
     "first partner illustration collection case series 3": {
       "display_name": "First Partner Illustration Collection Case (Series 3)",
-      "market_usd": 122.26
+      "market_usd": 121.48
     },
     "first partner illustration collection series 1": {
       "display_name": "First Partner Illustration Collection (Series 1)",
-      "market_usd": 48.55
+      "market_usd": 49.05
     },
     "first partner illustration collection series 2": {
       "display_name": "First Partner Illustration Collection (Series 2)",
-      "market_usd": 23.37
+      "market_usd": 23.32
     },
     "first partner illustration collection series 3": {
       "display_name": "First Partner Illustration Collection (Series 3)",
-      "market_usd": 23.19
+      "market_usd": 23.34
     },
     "flowing fists 3 pack blister wimpod": {
       "display_name": "Flowing Fists 3-Pack Blister [Wimpod]",
@@ -3152,11 +3324,11 @@
     },
     "flowing fists booster box case": {
       "display_name": "Flowing Fists Booster Box Case",
-      "market_usd": 983.83
+      "market_usd": 983.29
     },
     "flowing fists booster bundle": {
       "display_name": "Flowing Fists Booster Bundle",
-      "market_usd": 37.63
+      "market_usd": 37.62
     },
     "flowing fists booster bundle case": {
       "display_name": "Flowing Fists Booster Bundle Case",
@@ -3164,7 +3336,7 @@
     },
     "flowing fists booster pack": {
       "display_name": "Flowing Fists Booster Pack",
-      "market_usd": 14.98
+      "market_usd": 14.71
     },
     "flowing fists booster pack art bundle set of 4": {
       "display_name": "Flowing Fists Booster Pack Art Bundle [Set of 4]",
@@ -3176,7 +3348,7 @@
     },
     "flowing fists elite trainer box": {
       "display_name": "Flowing Fists Elite Trainer Box",
-      "market_usd": 70.8
+      "market_usd": 70.44
     },
     "flowing fists elite trainer box case": {
       "display_name": "Flowing Fists Elite Trainer Box Case",
@@ -3228,7 +3400,7 @@
     },
     "fusion strike booster pack": {
       "display_name": "Fusion Strike Booster Pack",
-      "market_usd": 19.98
+      "market_usd": 19.9
     },
     "fusion strike booster pack art bundle set of 4": {
       "display_name": "Fusion Strike Booster Pack Art Bundle [Set of 4]",
@@ -3252,7 +3424,7 @@
     },
     "fusion strike sleeved booster pack": {
       "display_name": "Fusion Strike Sleeved Booster Pack",
-      "market_usd": 25.61
+      "market_usd": 25.76
     },
     "fusion strike sleeved booster pack art bundle set of 4": {
       "display_name": "Fusion Strike Sleeved Booster Pack Art Bundle [Set of 4]",
@@ -3282,13 +3454,17 @@
       "display_name": "Garchomp & Giratina GX (Secret)",
       "market_usd": 135.53
     },
+    "garchomp giratina gx sm193": {
+      "display_name": "Garchomp & Giratina GX - SM193",
+      "market_usd": 107.35
+    },
     "gastly 2009 jason martinez": {
       "display_name": "Gastly - 2009 (Jason Martinez)",
       "market_usd": 8.09
     },
     "gengar 2009 jason martinez": {
       "display_name": "Gengar - 2009 (Jason Martinez)",
-      "market_usd": 39.61
+      "market_usd": 39.92
     },
     "giratina": {
       "display_name": "Giratina",
@@ -3306,17 +3482,25 @@
       "display_name": "Giratina Prism Star",
       "market_usd": 80.85
     },
+    "giratina sm151 prerelease": {
+      "display_name": "Giratina - SM151 (Prerelease)",
+      "market_usd": 34.7
+    },
+    "giratina sm151 prerelease staff": {
+      "display_name": "Giratina - SM151 (Prerelease) [Staff]",
+      "market_usd": 408.0
+    },
     "giratina v": {
       "display_name": "Giratina V",
-      "market_usd": 1.98
+      "market_usd": 2.03
     },
     "giratina v 130 196": {
       "display_name": "Giratina V - 130/196",
-      "market_usd": 12.27
+      "market_usd": 12.34
     },
     "giratina v alternate full art": {
       "display_name": "Giratina V (Alternate Full Art)",
-      "market_usd": 769.63
+      "market_usd": 773.25
     },
     "giratina v full art": {
       "display_name": "Giratina V (Full Art)",
@@ -3324,11 +3508,11 @@
     },
     "giratina v swsh259": {
       "display_name": "Giratina V - SWSH259",
-      "market_usd": 2.7
+      "market_usd": 2.58
     },
     "giratina vstar": {
       "display_name": "Giratina VSTAR",
-      "market_usd": 2.82
+      "market_usd": 2.9
     },
     "giratina vstar 131 196": {
       "display_name": "Giratina VSTAR - 131/196",
@@ -3344,11 +3528,11 @@
     },
     "giratina vstar 212 secret": {
       "display_name": "Giratina VSTAR (212) (Secret)",
-      "market_usd": 19.41
+      "market_usd": 19.54
     },
     "giratina vstar secret": {
       "display_name": "Giratina VSTAR (Secret)",
-      "market_usd": 243.06
+      "market_usd": 243.46
     },
     "glaceon leafeon vstar special collection set of 2": {
       "display_name": "Glaceon / Leafeon VSTAR Special Collection [Set of 2]",
@@ -3360,15 +3544,15 @@
     },
     "go booster pack": {
       "display_name": "Pokemon GO Booster Pack",
-      "market_usd": 15.94
+      "market_usd": 15.87
     },
     "go center elite trainer box plus exclusive": {
       "display_name": "Pokemon GO Pokemon Center Elite Trainer Box Plus (Exclusive)",
-      "market_usd": 230.87
+      "market_usd": 230.82
     },
     "go collection alolan exeggutor v": {
       "display_name": "Pokemon GO Collection [Alolan Exeggutor V]",
-      "market_usd": 54.38
+      "market_usd": 53.48
     },
     "go elite trainer box": {
       "display_name": "Pokemon GO Elite Trainer Box",
@@ -3408,11 +3592,11 @@
     },
     "go pin collection bulbasaur": {
       "display_name": "Pokemon GO Pin Collection [Bulbasaur]",
-      "market_usd": 69.13
+      "market_usd": 67.54
     },
     "go pin collection charmander": {
       "display_name": "Pokemon GO Pin Collection [Charmander]",
-      "market_usd": 88.25
+      "market_usd": 80.6
     },
     "go pin collection set of 3": {
       "display_name": "Pokemon GO Pin Collection [Set of 3]",
@@ -3420,7 +3604,7 @@
     },
     "go pin collection squirtle": {
       "display_name": "Pokemon GO Pin Collection [Squirtle]",
-      "market_usd": 81.37
+      "market_usd": 78.76
     },
     "go poke ball tin display": {
       "display_name": "Pokemon GO Poke Ball Tin Display",
@@ -3468,7 +3652,7 @@
     },
     "go tin snorlax": {
       "display_name": "Pokemon GO Tin [Snorlax]",
-      "market_usd": 86.01
+      "market_usd": 86.57
     },
     "golbat 2015 patrick martinez": {
       "display_name": "Golbat - 2015 (Patrick Martinez)",
@@ -3482,9 +3666,41 @@
       "display_name": "Greninja V-UNION Special Collection",
       "market_usd": 147.32
     },
+    "guardians rising booster box": {
+      "display_name": "Guardians Rising Booster Box",
+      "market_usd": 1920.0
+    },
+    "guardians rising booster pack": {
+      "display_name": "Guardians Rising Booster Pack",
+      "market_usd": 37.54
+    },
+    "guardians rising booster pack art bundle set of 4": {
+      "display_name": "Guardians Rising Booster Pack Art Bundle [Set of 4]",
+      "market_usd": 194.98
+    },
+    "guardians rising elite trainer box": {
+      "display_name": "Guardians Rising Elite Trainer Box",
+      "market_usd": 492.38
+    },
+    "guardians rising single pack blister lurantis": {
+      "display_name": "Guardians Rising Single Pack Blister [Lurantis]",
+      "market_usd": 46.99
+    },
+    "guardians rising single pack blister tsareena": {
+      "display_name": "Guardians Rising Single Pack Blister [Tsareena]",
+      "market_usd": 38.18
+    },
+    "guardians rising sleeved booster pack": {
+      "display_name": "Guardians Rising Sleeved Booster Pack",
+      "market_usd": 39.43
+    },
+    "guardians rising sleeved booster pack art bundle set of 4": {
+      "display_name": "Guardians Rising Sleeved Booster Pack Art Bundle [Set of 4]",
+      "market_usd": 152.0
+    },
     "haunter 2009 jason martinez": {
       "display_name": "Haunter - 2009 (Jason Martinez)",
-      "market_usd": 24.07
+      "market_usd": 25.17
     },
     "head ringer team flare hyper gear 2015 patrick martinez": {
       "display_name": "Head Ringer (Team Flare Hyper Gear) - 2015 (Patrick Martinez)",
@@ -3496,7 +3712,7 @@
     },
     "hidden fates booster pack": {
       "display_name": "Hidden Fates Booster Pack",
-      "market_usd": 48.82
+      "market_usd": 48.89
     },
     "hidden fates booster pack art bundle set of 4": {
       "display_name": "Hidden Fates Booster Pack Art Bundle [Set of 4]",
@@ -3521,10 +3737,6 @@
     "hidden fates elite trainer box case": {
       "display_name": "Hidden Fates Elite Trainer Box Case",
       "market_usd": 6498.0
-    },
-    "hidden fates pin collection mew": {
-      "display_name": "Hidden Fates Pin Collection [Mew]",
-      "market_usd": 274.5
     },
     "hidden fates pin collection mewtwo": {
       "display_name": "Hidden Fates Pin Collection [Mewtwo]",
@@ -3572,7 +3784,7 @@
     },
     "hunting gloves": {
       "display_name": "Hunting Gloves",
-      "market_usd": 0.07
+      "market_usd": 0.06
     },
     "hypnotoxic laser 2015 patrick martinez": {
       "display_name": "Hypnotoxic Laser - 2015 (Patrick Martinez)",
@@ -3580,11 +3792,11 @@
     },
     "iris s fighting spirit 149 159": {
       "display_name": "Iris's Fighting Spirit - 149/159",
-      "market_usd": 0.17
+      "market_usd": 0.16
     },
     "iris s fighting spirit 180 159": {
       "display_name": "Iris's Fighting Spirit - 180/159",
-      "market_usd": 1.03
+      "market_usd": 0.99
     },
     "iris s fighting spirit 190 217": {
       "display_name": "Iris's Fighting Spirit - 190/217",
@@ -3592,11 +3804,19 @@
     },
     "iris s fighting spirit 292 217": {
       "display_name": "Iris's Fighting Spirit - 292/217",
-      "market_usd": 17.52
+      "market_usd": 17.25
     },
     "island guardians gx premium collection": {
       "display_name": "Island Guardians GX Premium Collection",
       "market_usd": 560.0
+    },
+    "island guardians tin tapu bulu gx": {
+      "display_name": "Island Guardians Tin [Tapu Bulu GX]",
+      "market_usd": 168.98
+    },
+    "island guardians tin tapu koko gx": {
+      "display_name": "Island Guardians Tin [Tapu Koko GX]",
+      "market_usd": 175.0
     },
     "journey together 3 pack blister scrafty": {
       "display_name": "Journey Together 3 Pack Blister [Scrafty]",
@@ -3612,7 +3832,7 @@
     },
     "journey together booster box": {
       "display_name": "Journey Together Booster Box",
-      "market_usd": 198.77
+      "market_usd": 195.17
     },
     "journey together booster box case": {
       "display_name": "Journey Together Booster Box Case",
@@ -3620,7 +3840,7 @@
     },
     "journey together booster bundle": {
       "display_name": "Journey Together Booster Bundle",
-      "market_usd": 47.04
+      "market_usd": 46.19
     },
     "journey together booster bundle case": {
       "display_name": "Journey Together Booster Bundle Case",
@@ -3628,7 +3848,7 @@
     },
     "journey together booster pack": {
       "display_name": "Journey Together Booster Pack",
-      "market_usd": 5.99
+      "market_usd": 5.96
     },
     "journey together booster pack art bundle set of 4": {
       "display_name": "Journey Together Booster Pack Art Bundle [Set of 4]",
@@ -3636,7 +3856,7 @@
     },
     "journey together center elite trainer box exclusive": {
       "display_name": "Journey Together Pokemon Center Elite Trainer Box (Exclusive)",
-      "market_usd": 172.14
+      "market_usd": 172.29
     },
     "journey together elite trainer box": {
       "display_name": "Journey Together Elite Trainer Box",
@@ -3649,6 +3869,10 @@
     "journey together enhanced booster box case": {
       "display_name": "Journey Together Enhanced Booster Box Case",
       "market_usd": 1441.6
+    },
+    "journey together half booster box": {
+      "display_name": "Journey Together Half Booster Box",
+      "market_usd": 333.33
     },
     "journey together premium checklane blister klinklang": {
       "display_name": "Journey Together Premium Checklane Blister [Klinklang]",
@@ -3668,7 +3892,7 @@
     },
     "journey together single pack blister scraggy": {
       "display_name": "Journey Together Single Pack Blister [Scraggy]",
-      "market_usd": 11.08
+      "market_usd": 11.05
     },
     "journey together single pack blister yanma": {
       "display_name": "Journey Together Single Pack Blister [Yanma]",
@@ -3676,7 +3900,7 @@
     },
     "journey together sleeved booster pack": {
       "display_name": "Journey Together Sleeved Booster Pack",
-      "market_usd": 9.06
+      "market_usd": 9.01
     },
     "journey together sleeved booster pack art bundle set of 4": {
       "display_name": "Journey Together Sleeved Booster Pack Art Bundle [Set of 4]",
@@ -3684,7 +3908,7 @@
     },
     "kingambit illustration collection": {
       "display_name": "Kingambit Illustration Collection",
-      "market_usd": 46.35
+      "market_usd": 46.55
     },
     "kingambit illustration collection case": {
       "display_name": "Kingambit Illustration Collection Case",
@@ -3697,6 +3921,10 @@
     "leafeon vstar special collection": {
       "display_name": "Leafeon VSTAR Special Collection",
       "market_usd": 137.65
+    },
+    "legacy evolution pin collection": {
+      "display_name": "Legacy Evolution Pin Collection",
+      "market_usd": 349.0
     },
     "legends of galar tin galar partners tin 2 pack zacian v cinderace v retail exclusive": {
       "display_name": "Legends of Galar Tin + Galar Partners Tin 2-pack [Zacian V/Cinderace V] (Retail Exclusive)",
@@ -3760,7 +3988,7 @@
     },
     "lost origin elite trainer box": {
       "display_name": "Lost Origin Elite Trainer Box",
-      "market_usd": 224.8
+      "market_usd": 227.32
     },
     "lost origin elite trainer box case": {
       "display_name": "Lost Origin Elite Trainer Box Case",
@@ -3848,7 +4076,7 @@
     },
     "mega evolution 3 pack blister psyduck": {
       "display_name": "Mega Evolution 3 Pack Blister [Psyduck]",
-      "market_usd": 42.33
+      "market_usd": 42.35
     },
     "mega evolution ascended heroes collection case": {
       "display_name": "Mega Evolution: Ascended Heroes Collection case",
@@ -3880,15 +4108,15 @@
     },
     "mega evolution ascended heroes tech sticker collection charmander": {
       "display_name": "Mega Evolution: Ascended Heroes Tech Sticker Collection - Charmander",
-      "market_usd": 31.44
+      "market_usd": 31.94
     },
     "mega evolution ascended heroes tech sticker collection gastly": {
       "display_name": "Mega Evolution: Ascended Heroes Tech Sticker Collection - Gastly",
-      "market_usd": 30.77
+      "market_usd": 30.95
     },
     "mega evolution booster box": {
       "display_name": "Mega Evolution Booster Box",
-      "market_usd": 299.88
+      "market_usd": 299.67
     },
     "mega evolution booster box case": {
       "display_name": "Mega Evolution Booster Box Case",
@@ -3896,7 +4124,7 @@
     },
     "mega evolution booster bundle": {
       "display_name": "Mega Evolution Booster Bundle",
-      "market_usd": 67.14
+      "market_usd": 66.79
     },
     "mega evolution booster bundle case": {
       "display_name": "Mega Evolution Booster Bundle Case",
@@ -3904,7 +4132,7 @@
     },
     "mega evolution booster pack": {
       "display_name": "Mega Evolution Booster Pack",
-      "market_usd": 8.62
+      "market_usd": 8.75
     },
     "mega evolution booster pack art bundle set of 4": {
       "display_name": "Mega Evolution Booster Pack Art Bundle [Set of 4]",
@@ -3924,11 +4152,11 @@
     },
     "mega evolution elite trainer box mega gardevoir": {
       "display_name": "Mega Evolution Elite Trainer Box [Mega Gardevoir]",
-      "market_usd": 116.03
+      "market_usd": 115.76
     },
     "mega evolution elite trainer box mega lucario": {
       "display_name": "Mega Evolution Elite Trainer Box [Mega Lucario]",
-      "market_usd": 114.37
+      "market_usd": 115.91
     },
     "mega evolution enhanced booster box": {
       "display_name": "Mega Evolution Enhanced Booster Box",
@@ -3956,7 +4184,7 @@
     },
     "mega evolution sleeved booster pack": {
       "display_name": "Mega Evolution Sleeved Booster Pack",
-      "market_usd": 12.89
+      "market_usd": 12.9
     },
     "mega evolution sleeved booster pack art bundle set of 4": {
       "display_name": "Mega Evolution Sleeved Booster Pack Art Bundle [Set of 4]",
@@ -3990,6 +4218,10 @@
       "display_name": "Mewtwo V-UNION Special Collection",
       "market_usd": 177.2
     },
+    "mimikyu pin collection": {
+      "display_name": "Mimikyu Pin Collection",
+      "market_usd": 212.33
+    },
     "mimikyu sidekick collection": {
       "display_name": "Mimikyu Sidekick Collection",
       "market_usd": 226.54
@@ -4000,15 +4232,19 @@
     },
     "morpeko v union playmat premium collection": {
       "display_name": "Morpeko V-UNION Playmat Premium Collection",
-      "market_usd": 152.95
+      "market_usd": 154.47
     },
     "morpeko v union premium treasures collection": {
       "display_name": "Morpeko V-UNION Premium Treasures Collection",
-      "market_usd": 235.35
+      "market_usd": 234.59
     },
     "muscle band 2015 patrick martinez": {
       "display_name": "Muscle Band - 2015 (Patrick Martinez)",
       "market_usd": 2.9
+    },
+    "mysterious powers tin marshadow gx": {
+      "display_name": "Mysterious Powers Tin [Marshadow GX]",
+      "market_usd": 162.98
     },
     "n 2015 patrick martinez": {
       "display_name": "N - 2015 (Patrick Martinez)",
@@ -4064,11 +4300,11 @@
     },
     "obsidian flames booster pack": {
       "display_name": "Obsidian Flames Booster Pack",
-      "market_usd": 12.91
+      "market_usd": 12.83
     },
     "obsidian flames booster pack art bundle set of 4": {
       "display_name": "Obsidian Flames Booster Pack Art Bundle [Set of 4]",
-      "market_usd": 52.98
+      "market_usd": 52.66
     },
     "obsidian flames center elite trainer box exclusive": {
       "display_name": "Obsidian Flames Pokemon Center Elite Trainer Box (Exclusive)",
@@ -4132,7 +4368,7 @@
     },
     "paldea evolved booster box": {
       "display_name": "Paldea Evolved Booster Box",
-      "market_usd": 472.26
+      "market_usd": 472.04
     },
     "paldea evolved booster box case": {
       "display_name": "Paldea Evolved Booster Box Case",
@@ -4144,7 +4380,7 @@
     },
     "paldea evolved booster pack": {
       "display_name": "Paldea Evolved Booster Pack",
-      "market_usd": 15.48
+      "market_usd": 15.52
     },
     "paldea evolved booster pack art bundle set of 5": {
       "display_name": "Paldea Evolved Booster Pack Art Bundle [Set of 5]",
@@ -4172,7 +4408,7 @@
     },
     "paldea evolved single pack blister growlithe": {
       "display_name": "Paldea Evolved Single Pack Blister [Growlithe]",
-      "market_usd": 19.89
+      "market_usd": 19.91
     },
     "paldea evolved single pack blister smoliv": {
       "display_name": "Paldea Evolved Single Pack Blister [Smoliv]",
@@ -4184,7 +4420,7 @@
     },
     "paldea evolved sleeved booster pack art bundle set of 5": {
       "display_name": "Paldea Evolved Sleeved Booster Pack Art Bundle [Set of 5]",
-      "market_usd": 82.72
+      "market_usd": 83.0
     },
     "paldean fates booster bundle": {
       "display_name": "Paldean Fates Booster Bundle",
@@ -4192,7 +4428,7 @@
     },
     "paldean fates booster bundle display": {
       "display_name": "Paldean Fates Booster Bundle Display",
-      "market_usd": 1582.59
+      "market_usd": 1574.21
     },
     "paldean fates booster pack": {
       "display_name": "Paldean Fates Booster Pack",
@@ -4204,7 +4440,7 @@
     },
     "paldean fates center elite trainer box exclusive": {
       "display_name": "Paldean Fates Pokemon Center Elite Trainer Box (Exclusive)",
-      "market_usd": 535.18
+      "market_usd": 536.35
     },
     "paldean fates center elite trainer box exclusive case": {
       "display_name": "Paldean Fates Pokemon Center Elite Trainer Box (Exclusive) Case",
@@ -4213,10 +4449,6 @@
     "paldean fates elite trainer box": {
       "display_name": "Paldean Fates Elite Trainer Box",
       "market_usd": 420.85
-    },
-    "paldean fates elite trainer box case": {
-      "display_name": "Paldean Fates Elite Trainer Box Case",
-      "market_usd": 4199.95
     },
     "paldean fates great tusk ex iron treads ex premium collection": {
       "display_name": "Paldean Fates Great Tusk ex & Iron Treads ex Premium Collection",
@@ -4284,7 +4516,7 @@
     },
     "paldean fates tech sticker collection greavard": {
       "display_name": "Paldean Fates Tech Sticker Collection [Greavard]",
-      "market_usd": 73.1
+      "market_usd": 73.42
     },
     "paldean fates tech sticker collection maschiff": {
       "display_name": "Paldean Fates Tech Sticker Collection [Maschiff]",
@@ -4292,7 +4524,7 @@
     },
     "paldean fates tech sticker collections set of 3": {
       "display_name": "Paldean Fates Tech Sticker Collections [Set of 3]",
-      "market_usd": 221.56
+      "market_usd": 222.04
     },
     "paldean fates tin charizard ex": {
       "display_name": "Paldean Fates Tin [Charizard ex]",
@@ -4320,7 +4552,7 @@
     },
     "paradox rift 3 pack blister set of 2": {
       "display_name": "Paradox Rift 3 Pack Blister [Set of 2]",
-      "market_usd": 71.86
+      "market_usd": 71.15
     },
     "paradox rift booster box": {
       "display_name": "Paradox Rift Booster Box",
@@ -4336,7 +4568,7 @@
     },
     "paradox rift booster pack": {
       "display_name": "Paradox Rift Booster Pack",
-      "market_usd": 8.71
+      "market_usd": 8.74
     },
     "paradox rift booster pack art bundle set of 4": {
       "display_name": "Paradox Rift Booster Pack Art Bundle [Set of 4]",
@@ -4344,11 +4576,11 @@
     },
     "paradox rift center elite trainer box exclusive iron valiant": {
       "display_name": "Paradox Rift Pokemon Center Elite Trainer Box (Exclusive) [Iron Valiant]",
-      "market_usd": 172.79
+      "market_usd": 172.25
     },
     "paradox rift center elite trainer box exclusive roaring moon": {
       "display_name": "Paradox Rift Pokemon Center Elite Trainer Box (Exclusive) [Roaring Moon]",
-      "market_usd": 193.7
+      "market_usd": 193.98
     },
     "paradox rift center elite trainer box exclusive set of 2": {
       "display_name": "Paradox Rift Pokemon Center Elite Trainer Box (Exclusive) [Set of 2]",
@@ -4376,7 +4608,7 @@
     },
     "paradox rift sleeved booster pack": {
       "display_name": "Paradox Rift Sleeved Booster Pack",
-      "market_usd": 10.52
+      "market_usd": 10.57
     },
     "paradox rift sleeved booster pack art bundle set of 4": {
       "display_name": "Paradox Rift Sleeved Booster Pack Art Bundle [Set of 4]",
@@ -4384,11 +4616,11 @@
     },
     "perfect order 3 pack blister chikorita": {
       "display_name": "Perfect Order 3 Pack Blister [Chikorita]",
-      "market_usd": 18.63
+      "market_usd": 18.75
     },
     "perfect order booster box": {
       "display_name": "Perfect Order Booster Box",
-      "market_usd": 167.95
+      "market_usd": 165.63
     },
     "perfect order booster box case": {
       "display_name": "Perfect Order Booster Box Case",
@@ -4396,7 +4628,7 @@
     },
     "perfect order booster bundle": {
       "display_name": "Perfect Order Booster Bundle",
-      "market_usd": 33.62
+      "market_usd": 34.4
     },
     "perfect order booster bundle case": {
       "display_name": "Perfect Order Booster Bundle Case",
@@ -4404,7 +4636,7 @@
     },
     "perfect order booster pack": {
       "display_name": "Perfect Order Booster Pack",
-      "market_usd": 5.81
+      "market_usd": 5.82
     },
     "perfect order booster pack art bundle set of 4": {
       "display_name": "Perfect Order Booster Pack Art Bundle [Set of 4]",
@@ -4412,11 +4644,11 @@
     },
     "perfect order center elite trainer box": {
       "display_name": "Perfect Order Pokemon Center Elite Trainer Box",
-      "market_usd": 105.63
+      "market_usd": 105.67
     },
     "perfect order elite trainer box": {
       "display_name": "Perfect Order Elite Trainer Box",
-      "market_usd": 63.79
+      "market_usd": 65.45
     },
     "perfect order elite trainer box case": {
       "display_name": "Perfect Order Elite Trainer Box Case",
@@ -4444,7 +4676,7 @@
     },
     "perfect order sleeved booster pack": {
       "display_name": "Perfect Order Sleeved Booster Pack",
-      "market_usd": 6.92
+      "market_usd": 6.93
     },
     "perfect order sleeved booster pack art bundle set of 4": {
       "display_name": "Perfect Order Sleeved Booster Pack Art Bundle [Set of 4]",
@@ -4452,7 +4684,7 @@
     },
     "phantasmal flames 3 pack blister sneasel": {
       "display_name": "Phantasmal Flames 3 Pack Blister [Sneasel]",
-      "market_usd": 39.34
+      "market_usd": 39.39
     },
     "phantasmal flames 3 pack blister weavile": {
       "display_name": "Phantasmal Flames 3 Pack Blister [Weavile]",
@@ -4460,7 +4692,7 @@
     },
     "phantasmal flames booster box": {
       "display_name": "Phantasmal Flames Booster Box",
-      "market_usd": 339.31
+      "market_usd": 339.05
     },
     "phantasmal flames booster box case": {
       "display_name": "Phantasmal Flames Booster Box Case",
@@ -4468,7 +4700,7 @@
     },
     "phantasmal flames booster bundle": {
       "display_name": "Phantasmal Flames Booster Bundle",
-      "market_usd": 102.11
+      "market_usd": 101.34
     },
     "phantasmal flames booster bundle case": {
       "display_name": "Phantasmal Flames Booster Bundle Case",
@@ -4476,19 +4708,19 @@
     },
     "phantasmal flames booster pack": {
       "display_name": "Phantasmal Flames Booster Pack",
-      "market_usd": 11.92
+      "market_usd": 12.21
     },
     "phantasmal flames booster pack art bundle set of 4": {
       "display_name": "Phantasmal Flames Booster Pack Art Bundle [Set of 4]",
-      "market_usd": 46.66
+      "market_usd": 46.43
     },
     "phantasmal flames center elite trainer box exclusive": {
       "display_name": "Phantasmal Flames Pokemon Center Elite Trainer Box (Exclusive)",
-      "market_usd": 222.01
+      "market_usd": 224.17
     },
     "phantasmal flames elite trainer box": {
       "display_name": "Phantasmal Flames Elite Trainer Box",
-      "market_usd": 167.29
+      "market_usd": 166.11
     },
     "phantasmal flames elite trainer box case": {
       "display_name": "Phantasmal Flames Elite Trainer Box Case",
@@ -4516,7 +4748,7 @@
     },
     "phantasmal flames sleeved booster pack": {
       "display_name": "Phantasmal Flames Sleeved Booster Pack",
-      "market_usd": 11.21
+      "market_usd": 11.22
     },
     "phantasmal flames sleeved booster pack art bundle set of 4": {
       "display_name": "Phantasmal Flames Sleeved Booster Pack Art Bundle [Set of 4]",
@@ -4540,7 +4772,7 @@
     },
     "pitch black 3 pack blister binacle": {
       "display_name": "Pitch Black 3-Pack Blister [Binacle]",
-      "market_usd": 18.43
+      "market_usd": 18.41
     },
     "pitch black 3 pack blister case": {
       "display_name": "Pitch Black 3-Pack Blister Case",
@@ -4548,7 +4780,7 @@
     },
     "pitch black booster box": {
       "display_name": "Pitch Black Booster Box",
-      "market_usd": 182.62
+      "market_usd": 180.71
     },
     "pitch black booster box case": {
       "display_name": "Pitch Black Booster Box Case",
@@ -4556,7 +4788,7 @@
     },
     "pitch black booster bundle": {
       "display_name": "Pitch Black Booster Bundle",
-      "market_usd": 35.7
+      "market_usd": 37.12
     },
     "pitch black booster bundle case": {
       "display_name": "Pitch Black Booster Bundle Case",
@@ -4564,7 +4796,7 @@
     },
     "pitch black booster pack": {
       "display_name": "Pitch Black Booster Pack",
-      "market_usd": 6.06
+      "market_usd": 6.04
     },
     "pitch black booster pack art bundle set of 4": {
       "display_name": "Pitch Black Booster Pack Art Bundle [Set of 4]",
@@ -4572,11 +4804,11 @@
     },
     "pitch black center elite trainer box exclusive": {
       "display_name": "Pitch Black Pokemon Center Elite Trainer Box (Exclusive)",
-      "market_usd": 109.81
+      "market_usd": 109.65
     },
     "pitch black elite trainer box": {
       "display_name": "Pitch Black Elite Trainer Box",
-      "market_usd": 77.44
+      "market_usd": 77.7
     },
     "pitch black elite trainer box case": {
       "display_name": "Pitch Black Elite Trainer Box Case",
@@ -4604,7 +4836,7 @@
     },
     "pitch black sleeved booster pack": {
       "display_name": "Pitch Black Sleeved Booster Pack",
-      "market_usd": 6.52
+      "market_usd": 6.61
     },
     "pitch black sleeved booster pack art bundle set of 4": {
       "display_name": "Pitch Black Sleeved Booster Pack Art Bundle [Set of 4]",
@@ -4620,19 +4852,19 @@
     },
     "premium poster collection case": {
       "display_name": "Premium Poster Collection Case",
-      "market_usd": 914.37
+      "market_usd": 904.7
     },
     "premium poster collection mega gardevoir": {
       "display_name": "Premium Poster Collection: Mega Gardevoir",
-      "market_usd": 115.12
+      "market_usd": 116.76
     },
     "premium poster collection mega lucario": {
       "display_name": "Premium Poster Collection: Mega Lucario",
-      "market_usd": 116.7
+      "market_usd": 120.41
     },
     "premium power pro": {
       "display_name": "Premium Power Pro",
-      "market_usd": 0.25
+      "market_usd": 0.21
     },
     "premium power pro 124 132": {
       "display_name": "Premium Power Pro - 124/132",
@@ -4644,7 +4876,11 @@
     },
     "premium power pro 174 132": {
       "display_name": "Premium Power Pro - 174/132",
-      "market_usd": 2.37
+      "market_usd": 2.45
+    },
+    "premium trainer s xy collection": {
+      "display_name": "Premium Trainer's XY Collection",
+      "market_usd": 3125.0
     },
     "prismatic evolutions 2 pack blister case": {
       "display_name": "Prismatic Evolutions 2-Pack Blister Case",
@@ -4664,11 +4900,11 @@
     },
     "prismatic evolutions binder collection": {
       "display_name": "Prismatic Evolutions Binder Collection",
-      "market_usd": 115.24
+      "market_usd": 115.16
     },
     "prismatic evolutions booster bundle": {
       "display_name": "Prismatic Evolutions Booster Bundle",
-      "market_usd": 85.94
+      "market_usd": 82.98
     },
     "prismatic evolutions booster bundle display": {
       "display_name": "Prismatic Evolutions Booster Bundle Display",
@@ -4684,15 +4920,15 @@
     },
     "prismatic evolutions booster pack": {
       "display_name": "Prismatic Evolutions Booster Pack",
-      "market_usd": 13.97
+      "market_usd": 13.99
     },
     "prismatic evolutions booster pack art bundle set of 4": {
       "display_name": "Prismatic Evolutions Booster Pack Art Bundle [Set of 4]",
-      "market_usd": 56.67
+      "market_usd": 56.84
     },
     "prismatic evolutions center elite trainer box exclusive": {
       "display_name": "Prismatic Evolutions Pokemon Center Elite Trainer Box (Exclusive)",
-      "market_usd": 397.0
+      "market_usd": 397.96
     },
     "prismatic evolutions center elite trainer box exclusive case": {
       "display_name": "Prismatic Evolutions Pokemon Center Elite Trainer Box (Exclusive) Case",
@@ -4700,19 +4936,19 @@
     },
     "prismatic evolutions elite trainer box": {
       "display_name": "Prismatic Evolutions Elite Trainer Box",
-      "market_usd": 142.68
+      "market_usd": 141.2
     },
     "prismatic evolutions elite trainer box case": {
       "display_name": "Prismatic Evolutions Elite Trainer Box Case",
-      "market_usd": 1364.78
+      "market_usd": 1369.04
     },
     "prismatic evolutions elite trainer box dollar general exclusive": {
       "display_name": "Prismatic Evolutions Elite Trainer Box (Dollar General Exclusive)",
-      "market_usd": 156.2
+      "market_usd": 157.6
     },
     "prismatic evolutions mini tin display": {
       "display_name": "Prismatic Evolutions Mini Tin Display",
-      "market_usd": 244.38
+      "market_usd": 243.94
     },
     "prismatic evolutions mini tin display case": {
       "display_name": "Prismatic Evolutions Mini Tin Display Case",
@@ -4740,7 +4976,7 @@
     },
     "prismatic evolutions mini tin sylveon": {
       "display_name": "Prismatic Evolutions Mini Tin [Sylveon]",
-      "market_usd": 40.8
+      "market_usd": 40.84
     },
     "prismatic evolutions mini tin umbreon": {
       "display_name": "Prismatic Evolutions Mini Tin [Umbreon]",
@@ -4752,7 +4988,7 @@
     },
     "prismatic evolutions poster collection": {
       "display_name": "Prismatic Evolutions Poster Collection",
-      "market_usd": 40.26
+      "market_usd": 40.64
     },
     "prismatic evolutions poster collection case": {
       "display_name": "Prismatic Evolutions Poster Collection Case",
@@ -4760,7 +4996,7 @@
     },
     "prismatic evolutions premium figure collection": {
       "display_name": "Prismatic Evolutions Premium Figure Collection",
-      "market_usd": 197.89
+      "market_usd": 198.89
     },
     "prismatic evolutions premium figure collection case": {
       "display_name": "Prismatic Evolutions Premium Figure Collection Case",
@@ -4768,7 +5004,7 @@
     },
     "prismatic evolutions super premium collection": {
       "display_name": "Prismatic Evolutions Super-Premium Collection",
-      "market_usd": 244.51
+      "market_usd": 246.58
     },
     "prismatic evolutions super premium collection case": {
       "display_name": "Prismatic Evolutions Super-Premium Collection Case",
@@ -4780,11 +5016,11 @@
     },
     "prismatic evolutions tech sticker collection glaceon": {
       "display_name": "Prismatic Evolutions Tech Sticker Collection [Glaceon]",
-      "market_usd": 40.29
+      "market_usd": 41.72
     },
     "prismatic evolutions tech sticker collection leafeon": {
       "display_name": "Prismatic Evolutions Tech Sticker Collection [Leafeon]",
-      "market_usd": 40.87
+      "market_usd": 41.36
     },
     "prismatic evolutions tech sticker collection set of 3": {
       "display_name": "Prismatic Evolutions Tech Sticker Collection [Set of 3]",
@@ -4792,7 +5028,7 @@
     },
     "prismatic evolutions tech sticker collection sylveon": {
       "display_name": "Prismatic Evolutions Tech Sticker Collection [Sylveon]",
-      "market_usd": 45.2
+      "market_usd": 45.42
     },
     "professor juniper 2015 patrick martinez": {
       "display_name": "Professor Juniper - 2015 (Patrick Martinez)",
@@ -4820,7 +5056,7 @@
     },
     "rebel clash booster pack": {
       "display_name": "Rebel Clash Booster Pack",
-      "market_usd": 11.22
+      "market_usd": 11.25
     },
     "rebel clash booster pack art bundle set of 4": {
       "display_name": "Rebel Clash Booster Pack Art Bundle [Set of 4]",
@@ -4856,7 +5092,7 @@
     },
     "rocky fighting energy 087 088 cosmos holo": {
       "display_name": "Rocky Fighting Energy - 087/088 (Cosmos Holo)",
-      "market_usd": 1.6
+      "market_usd": 1.64
     },
     "roseanne s research 2009 jason martinez": {
       "display_name": "Roseanne's Research - 2009 (Jason Martinez)",
@@ -4864,7 +5100,7 @@
     },
     "sam s club 151 4 mini tins 4 promo cards bundle": {
       "display_name": "Sam's Club 151 (4 Mini Tins + 4 Promo Cards Bundle)",
-      "market_usd": 202.79
+      "market_usd": 203.06
     },
     "scarlet violet 3 pack blister arcanine": {
       "display_name": "Scarlet & Violet 3 Pack Blister [Arcanine]",
@@ -4880,7 +5116,7 @@
     },
     "scarlet violet booster box": {
       "display_name": "Scarlet & Violet Booster Box",
-      "market_usd": 299.93
+      "market_usd": 300.56
     },
     "scarlet violet booster box case": {
       "display_name": "Scarlet & Violet Booster Box Case",
@@ -4892,7 +5128,7 @@
     },
     "scarlet violet booster pack": {
       "display_name": "Scarlet & Violet Booster Pack",
-      "market_usd": 10.26
+      "market_usd": 10.27
     },
     "scarlet violet booster pack art bundle set of 4": {
       "display_name": "Scarlet & Violet Booster Pack Art Bundle [Set of 4]",
@@ -4904,7 +5140,7 @@
     },
     "scarlet violet center elite trainer box exclusive miraidon": {
       "display_name": "Scarlet & Violet Pokemon Center Elite Trainer Box (Exclusive) [Miraidon]",
-      "market_usd": 313.9
+      "market_usd": 313.86
     },
     "scarlet violet elite trainer box case": {
       "display_name": "Scarlet & Violet Elite Trainer Box Case",
@@ -4912,19 +5148,15 @@
     },
     "scarlet violet elite trainer box koraidon": {
       "display_name": "Scarlet & Violet Elite Trainer Box [Koraidon]",
-      "market_usd": 145.91
+      "market_usd": 146.11
     },
     "scarlet violet elite trainer box miraidon": {
       "display_name": "Scarlet & Violet Elite Trainer Box [Miraidon]",
-      "market_usd": 146.95
+      "market_usd": 148.44
     },
     "scarlet violet premium checklane blister gengar": {
       "display_name": "Scarlet & Violet Premium Checklane Blister [Gengar]",
-      "market_usd": 30.0
-    },
-    "scarlet violet premium checklane blister hisuian zoroark": {
-      "display_name": "Scarlet & Violet Premium Checklane Blister [Hisuian Zoroark]",
-      "market_usd": 15.0
+      "market_usd": 40.0
     },
     "scarlet violet premium checklane blister machamp": {
       "display_name": "Scarlet & Violet Premium Checklane Blister [Machamp]",
@@ -4968,7 +5200,7 @@
     },
     "shining fates booster pack": {
       "display_name": "Shining Fates Booster Pack",
-      "market_usd": 16.54
+      "market_usd": 16.47
     },
     "shining fates booster pack art bundle set of 4": {
       "display_name": "Shining Fates Booster Pack Art Bundle [Set of 4]",
@@ -4976,7 +5208,7 @@
     },
     "shining fates collection pikachu v": {
       "display_name": "Shining Fates Collection [Pikachu V]",
-      "market_usd": 69.3
+      "market_usd": 68.54
     },
     "shining fates collection pikachu v case": {
       "display_name": "Shining Fates Collection Pikachu V Case",
@@ -4988,7 +5220,7 @@
     },
     "shining fates collection shiny cramorant v": {
       "display_name": "Shining Fates Collection [Shiny Cramorant V]",
-      "market_usd": 82.18
+      "market_usd": 82.04
     },
     "shining fates collection shiny eldegoss v": {
       "display_name": "Shining Fates Collection [Shiny Eldegoss V]",
@@ -4996,7 +5228,7 @@
     },
     "shining fates elite trainer box": {
       "display_name": "Shining Fates Elite Trainer Box",
-      "market_usd": 151.95
+      "market_usd": 152.62
     },
     "shining fates elite trainer box case": {
       "display_name": "Shining Fates Elite Trainer Box Case",
@@ -5052,7 +5284,7 @@
     },
     "shining fates premium collection shiny crobat": {
       "display_name": "Shining Fates Premium Collection [Shiny Crobat]",
-      "market_usd": 112.12
+      "market_usd": 112.42
     },
     "shining fates premium collection shiny dragapult": {
       "display_name": "Shining Fates Premium Collection [Shiny Dragapult]",
@@ -5070,21 +5302,57 @@
       "display_name": "Shining Fates V Tin [Eldegoss V]",
       "market_usd": 71.36
     },
+    "shining legends booster pack": {
+      "display_name": "Shining Legends Booster Pack",
+      "market_usd": 122.71
+    },
+    "shining legends elite trainer box": {
+      "display_name": "Shining Legends Elite Trainer Box",
+      "market_usd": 1385.88
+    },
+    "shining legends pin collection marshadow": {
+      "display_name": "Shining Legends Pin Collection: Marshadow",
+      "market_usd": 387.85
+    },
+    "shining legends pin collection mewtwo": {
+      "display_name": "Shining Legends Pin Collection: Mewtwo",
+      "market_usd": 431.93
+    },
+    "shining legends pin collection pikachu": {
+      "display_name": "Shining Legends Pin Collection: Pikachu",
+      "market_usd": 430.5
+    },
+    "shining legends pin collection zoroark": {
+      "display_name": "Shining Legends Pin Collection: Zoroark",
+      "market_usd": 439.4
+    },
+    "shining legends special collection raichu gx": {
+      "display_name": "Shining Legends Special Collection: Raichu GX",
+      "market_usd": 680.09
+    },
+    "shining legends special collection zoroark gx": {
+      "display_name": "Shining Legends Special Collection: Zoroark GX",
+      "market_usd": 499.99
+    },
+    "shining legends super premium collection ho oh gx": {
+      "display_name": "Shining Legends Super-Premium Collection [Ho-Oh GX]",
+      "market_usd": 2200.0
+    },
     "shrouded fable 3 pack blister pecharunt": {
       "display_name": "Shrouded Fable 3-Pack Blister [Pecharunt]",
       "market_usd": 41.31
     },
     "shrouded fable booster bundle": {
       "display_name": "Shrouded Fable Booster Bundle",
-      "market_usd": 49.53
+      "market_usd": 49.29
     },
     "shrouded fable booster pack": {
       "display_name": "Shrouded Fable Booster Pack",
-      "market_usd": 11.17
+      "market_usd": 11.16
     },
     "shrouded fable center elite trainer box exclusive": {
       "display_name": "Shrouded Fable Pokemon Center Elite Trainer Box (Exclusive)",
-      "market_usd": 143.47
+      "market_usd": 144.99
     },
     "shrouded fable center elite trainer box exclusive case": {
       "display_name": "Shrouded Fable Pokemon Center Elite Trainer Box (Exclusive) Case",
@@ -5092,7 +5360,7 @@
     },
     "shrouded fable elite trainer box": {
       "display_name": "Shrouded Fable Elite Trainer Box",
-      "market_usd": 112.84
+      "market_usd": 113.16
     },
     "shrouded fable elite trainer box case": {
       "display_name": "Shrouded Fable Elite Trainer Box Case",
@@ -5128,7 +5396,7 @@
     },
     "silver tempest 3 pack blister manaphy": {
       "display_name": "Silver Tempest 3 Pack Blister [Manaphy]",
-      "market_usd": 54.53
+      "market_usd": 55.74
     },
     "silver tempest 3 pack blister togetic": {
       "display_name": "Silver Tempest 3 Pack Blister [Togetic]",
@@ -5136,7 +5404,7 @@
     },
     "silver tempest booster box": {
       "display_name": "Silver Tempest Booster Box",
-      "market_usd": 526.07
+      "market_usd": 529.39
     },
     "silver tempest booster box case": {
       "display_name": "Silver Tempest Booster Box Case",
@@ -5144,11 +5412,11 @@
     },
     "silver tempest booster bundle": {
       "display_name": "Silver Tempest Booster Bundle",
-      "market_usd": 122.3
+      "market_usd": 122.1
     },
     "silver tempest booster pack": {
       "display_name": "Silver Tempest Booster Pack",
-      "market_usd": 15.12
+      "market_usd": 15.17
     },
     "silver tempest booster pack art bundle set of 4": {
       "display_name": "Silver Tempest Booster Pack Art Bundle [Set of 4]",
@@ -5180,7 +5448,7 @@
     },
     "silver tempest sleeved booster pack": {
       "display_name": "Silver Tempest Sleeved Booster Pack",
-      "market_usd": 18.77
+      "market_usd": 19.09
     },
     "silver tempest sleeved booster pack art bundle set of 4": {
       "display_name": "Silver Tempest Sleeved Booster Pack Art Bundle [Set of 4]",
@@ -5202,9 +5470,13 @@
       "display_name": "SM - Cosmic Eclipse Sleeved Booster Pack",
       "market_usd": 136.53
     },
+    "spring 2017 collector s chest tin": {
+      "display_name": "Spring 2017 Collector's Chest Tin",
+      "market_usd": 239.48
+    },
     "spring 2020 collector s chest tin": {
       "display_name": "Spring 2020 Collector's Chest Tin",
-      "market_usd": 181.63
+      "market_usd": 175.25
     },
     "spring 2021 collector s chest tin": {
       "display_name": "Spring 2021 Collector's Chest Tin",
@@ -5232,7 +5504,7 @@
     },
     "stellar crown booster box": {
       "display_name": "Stellar Crown Booster Box",
-      "market_usd": 300.19
+      "market_usd": 300.62
     },
     "stellar crown booster box case": {
       "display_name": "Stellar Crown Booster Box Case",
@@ -5248,7 +5520,7 @@
     },
     "stellar crown booster pack": {
       "display_name": "Stellar Crown Booster Pack",
-      "market_usd": 10.38
+      "market_usd": 10.43
     },
     "stellar crown booster pack art bundle set of 4": {
       "display_name": "Stellar Crown Booster Pack Art Bundle [Set of 4]",
@@ -5260,7 +5532,7 @@
     },
     "stellar crown elite trainer box": {
       "display_name": "Stellar Crown Elite Trainer Box",
-      "market_usd": 152.3
+      "market_usd": 152.32
     },
     "stellar crown half booster box": {
       "display_name": "Stellar Crown Half Booster Box",
@@ -5302,6 +5574,34 @@
       "display_name": "Stone Fighting Energy",
       "market_usd": 0.21
     },
+    "sun moon base set 3 pack blister togedemaru": {
+      "display_name": "Sun & Moon Base Set 3 Pack Blister [Togedemaru]",
+      "market_usd": 160.99
+    },
+    "sun moon booster box": {
+      "display_name": "Sun & Moon Booster Box",
+      "market_usd": 1035.58
+    },
+    "sun moon booster pack": {
+      "display_name": "Sun & Moon Booster Pack",
+      "market_usd": 25.11
+    },
+    "sun moon booster pack art bundle set of 5": {
+      "display_name": "Sun & Moon Booster Pack Art Bundle [Set of 5]",
+      "market_usd": 120.86
+    },
+    "sun moon elite trainer box lunala": {
+      "display_name": "Sun & Moon Elite Trainer Box [Lunala]",
+      "market_usd": 270.84
+    },
+    "sun moon elite trainer box solgaleo": {
+      "display_name": "Sun & Moon Elite Trainer Box [Solgaleo]",
+      "market_usd": 264.14
+    },
+    "sun moon single blister pack pikipek": {
+      "display_name": "Sun & Moon Single Blister Pack [Pikipek]",
+      "market_usd": 49.99
+    },
     "super scoop up 2015 patrick martinez": {
       "display_name": "Super Scoop Up - 2015 (Patrick Martinez)",
       "market_usd": 0.18
@@ -5316,7 +5616,7 @@
     },
     "surging sparks booster box": {
       "display_name": "Surging Sparks Booster Box",
-      "market_usd": 317.3
+      "market_usd": 316.9
     },
     "surging sparks booster box case": {
       "display_name": "Surging Sparks Booster Box Case",
@@ -5324,7 +5624,7 @@
     },
     "surging sparks booster bundle": {
       "display_name": "Surging Sparks Booster Bundle",
-      "market_usd": 71.29
+      "market_usd": 71.1
     },
     "surging sparks booster bundle case": {
       "display_name": "Surging Sparks Booster Bundle Case",
@@ -5332,11 +5632,11 @@
     },
     "surging sparks booster bundle retail": {
       "display_name": "Surging Sparks Booster Bundle (Retail)",
-      "market_usd": 59.34
+      "market_usd": 59.31
     },
     "surging sparks booster pack": {
       "display_name": "Surging Sparks Booster Pack",
-      "market_usd": 8.73
+      "market_usd": 8.74
     },
     "surging sparks booster pack art bundle set of 4": {
       "display_name": "Surging Sparks Booster Pack Art Bundle [Set of 4]",
@@ -5344,7 +5644,7 @@
     },
     "surging sparks center elite trainer box exclusive": {
       "display_name": "Surging Sparks Pokemon Center Elite Trainer Box (Exclusive)",
-      "market_usd": 241.01
+      "market_usd": 242.33
     },
     "surging sparks center elite trainer box exclusive case": {
       "display_name": "Surging Sparks Pokemon Center Elite Trainer Box (Exclusive) Case",
@@ -5352,7 +5652,7 @@
     },
     "surging sparks elite trainer box": {
       "display_name": "Surging Sparks Elite Trainer Box",
-      "market_usd": 145.14
+      "market_usd": 145.26
     },
     "surging sparks elite trainer box case": {
       "display_name": "Surging Sparks Elite Trainer Box Case",
@@ -5388,11 +5688,11 @@
     },
     "surging sparks sleeved booster pack": {
       "display_name": "Surging Sparks Sleeved Booster Pack",
-      "market_usd": 11.34
+      "market_usd": 11.35
     },
     "surging sparks sleeved booster pack bundle set of 4": {
       "display_name": "Surging Sparks Sleeved Booster Pack Bundle [Set of 4]",
-      "market_usd": 45.67
+      "market_usd": 45.8
     },
     "surging sparks sleeved booster pack case": {
       "display_name": "Surging Sparks Sleeved Booster Pack Case",
@@ -5404,7 +5704,7 @@
     },
     "suspicious food tin secret": {
       "display_name": "Suspicious Food Tin (Secret)",
-      "market_usd": 1.56
+      "market_usd": 1.55
     },
     "sword and shield base set booster pack art bundle set of 4": {
       "display_name": "Sword and Shield Base Set Booster Pack Art Bundle [Set of 4]",
@@ -5428,7 +5728,7 @@
     },
     "sword shield elite trainer box plus zacian": {
       "display_name": "Sword & Shield Elite Trainer Box Plus [Zacian]",
-      "market_usd": 304.65
+      "market_usd": 300.96
     },
     "sword shield elite trainer box plus zamazenta": {
       "display_name": "Sword & Shield Elite Trainer Box Plus [Zamazenta]",
@@ -5440,11 +5740,11 @@
     },
     "sword shield elite trainer box zacian": {
       "display_name": "Sword & Shield Elite Trainer Box [Zacian]",
-      "market_usd": 197.03
+      "market_usd": 193.32
     },
     "sword shield elite trainer box zamazenta": {
       "display_name": "Sword & Shield Elite Trainer Box [Zamazenta]",
-      "market_usd": 178.61
+      "market_usd": 175.78
     },
     "sword shield figure collection": {
       "display_name": "Sword & Shield Figure Collection",
@@ -5460,7 +5760,7 @@
     },
     "sword shield ultra premium collection charizard": {
       "display_name": "Sword & Shield Ultra-Premium Collection: Charizard",
-      "market_usd": 582.83
+      "market_usd": 585.48
     },
     "sword shield ultra premium collection charizard case": {
       "display_name": "Sword & Shield Ultra-Premium Collection: Charizard Case",
@@ -5474,10 +5774,6 @@
       "display_name": "TAG TEAM Tin [Celebi & Venusaur GX]",
       "market_usd": 673.74
     },
-    "tag team tin eevee snorlax gx": {
-      "display_name": "TAG TEAM Tin [Eevee & Snorlax GX]",
-      "market_usd": 797.49
-    },
     "tag team tin pikachu zekrom gx": {
       "display_name": "TAG TEAM Tin [Pikachu & Zekrom GX]",
       "market_usd": 777.92
@@ -5485,6 +5781,10 @@
     "tag team tin set of 3": {
       "display_name": "TAG TEAM Tin [Set of 3]",
       "market_usd": 2749.95
+    },
+    "tapu koko figure collection": {
+      "display_name": "Tapu Koko Figure Collection",
+      "market_usd": 189.9
     },
     "team galactic s invention g 105 poke turn 2009 jason martinez": {
       "display_name": "Team Galactic's Invention G-105 Poke Turn - 2009 (Jason Martinez)",
@@ -5544,7 +5844,7 @@
     },
     "temporal forces booster pack": {
       "display_name": "Temporal Forces Booster Pack",
-      "market_usd": 11.94
+      "market_usd": 11.95
     },
     "temporal forces booster pack art bundle set of 4": {
       "display_name": "Temporal Forces Booster Pack Art Bundle [Set of 4]",
@@ -5552,11 +5852,11 @@
     },
     "temporal forces center elite trainer box exclusive iron leaves": {
       "display_name": "Temporal Forces Pokemon Center Elite Trainer Box (Exclusive) [Iron Leaves]",
-      "market_usd": 198.29
+      "market_usd": 198.33
     },
     "temporal forces center elite trainer box exclusive walking wake": {
       "display_name": "Temporal Forces Pokemon Center Elite Trainer Box (Exclusive) [Walking Wake]",
-      "market_usd": 211.93
+      "market_usd": 210.54
     },
     "temporal forces elite trainer box iron leaves ex": {
       "display_name": "Temporal Forces Elite Trainer Box [Iron Leaves ex]",
@@ -5564,7 +5864,7 @@
     },
     "temporal forces elite trainer box set of 2": {
       "display_name": "Temporal Forces Elite Trainer Box [Set of 2]",
-      "market_usd": 262.58
+      "market_usd": 264.53
     },
     "temporal forces elite trainer box walking wake": {
       "display_name": "Temporal Forces Elite Trainer Box [Walking Wake]",
@@ -5596,7 +5896,7 @@
     },
     "temporal forces sleeved booster pack art bundle set of 4": {
       "display_name": "Temporal Forces Sleeved Booster Pack Art Bundle [Set of 4]",
-      "market_usd": 46.37
+      "market_usd": 46.69
     },
     "temporal forces sleeved booster pack bundle set of 8": {
       "display_name": "Temporal Forces Sleeved Booster Pack Bundle [Set of 8]",
@@ -5604,11 +5904,11 @@
     },
     "ting lu": {
       "display_name": "Ting-Lu",
-      "market_usd": 0.16
+      "market_usd": 0.15
     },
     "ting lu ex": {
       "display_name": "Ting-Lu ex",
-      "market_usd": 0.59
+      "market_usd": 0.6
     },
     "ting lu ex 127 193": {
       "display_name": "Ting-Lu ex - 127/193",
@@ -5616,19 +5916,19 @@
     },
     "ting lu ex 243 193": {
       "display_name": "Ting-Lu ex - 243/193",
-      "market_usd": 1.24
+      "market_usd": 1.22
     },
     "ting lu ex 263 193": {
       "display_name": "Ting-Lu ex - 263/193",
-      "market_usd": 11.0
+      "market_usd": 10.88
     },
     "ting lu ex 275 193": {
       "display_name": "Ting-Lu ex - 275/193",
-      "market_usd": 3.97
+      "market_usd": 4.0
     },
     "tinkatink": {
       "display_name": "Tinkatink",
-      "market_usd": 8.69
+      "market_usd": 8.64
     },
     "tinkatink 025 cosmos holo": {
       "display_name": "Tinkatink - 025 (Cosmos Holo)",
@@ -5636,7 +5936,7 @@
     },
     "tinkatink 082 182": {
       "display_name": "Tinkatink - 082/182",
-      "market_usd": 0.15
+      "market_usd": 0.14
     },
     "tinkatink 083 182": {
       "display_name": "Tinkatink - 083/182",
@@ -5644,11 +5944,11 @@
     },
     "tinkatink 100 193": {
       "display_name": "Tinkatink - 100/193",
-      "market_usd": 0.13
+      "market_usd": 0.15
     },
     "tinkatink 101 193": {
       "display_name": "Tinkatink - 101/193",
-      "market_usd": 0.16
+      "market_usd": 0.18
     },
     "tinkatink 102 193": {
       "display_name": "Tinkatink - 102/193",
@@ -5656,15 +5956,15 @@
     },
     "tinkatink 216 193": {
       "display_name": "Tinkatink - 216/193",
-      "market_usd": 27.09
+      "market_usd": 27.28
     },
     "tinkaton": {
       "display_name": "Tinkaton",
-      "market_usd": 0.21
+      "market_usd": 0.2
     },
     "tinkaton 020 prerelease": {
       "display_name": "Tinkaton - 020 (Prerelease)",
-      "market_usd": 3.81
+      "market_usd": 3.71
     },
     "tinkaton 020 prerelease staff": {
       "display_name": "Tinkaton - 020 (Prerelease) [Staff]",
@@ -5672,19 +5972,19 @@
     },
     "tinkaton 140 cosmo holo": {
       "display_name": "Tinkaton - 140 (Cosmo Holo)",
-      "market_usd": 1.28
+      "market_usd": 1.34
     },
     "tinkaton ex 031": {
       "display_name": "Tinkaton ex - 031",
-      "market_usd": 11.23
+      "market_usd": 11.18
     },
     "tinkaton ex 240 193": {
       "display_name": "Tinkaton ex - 240/193",
-      "market_usd": 10.35
+      "market_usd": 10.33
     },
     "tinkaton ex 262 193": {
       "display_name": "Tinkaton ex - 262/193",
-      "market_usd": 46.39
+      "market_usd": 45.48
     },
     "tinkatuff": {
       "display_name": "Tinkatuff",
@@ -5692,7 +5992,7 @@
     },
     "tinkatuff 103 193": {
       "display_name": "Tinkatuff - 103/193",
-      "market_usd": 0.13
+      "market_usd": 0.12
     },
     "tinkatuff 104 193": {
       "display_name": "Tinkatuff - 104/193",
@@ -5700,7 +6000,15 @@
     },
     "tinkatuff 217 193": {
       "display_name": "Tinkatuff - 217/193",
-      "market_usd": 31.54
+      "market_usd": 31.31
+    },
+    "tormenting spray": {
+      "display_name": "Tormenting Spray",
+      "market_usd": 0.13
+    },
+    "trick or trade booster bundle 120 ct": {
+      "display_name": "Trick or Trade BOOster Bundle (120 ct)",
+      "market_usd": 222.49
     },
     "trick or trade booster bundle 2023 120 ct": {
       "display_name": "Trick or Trade BOOster Bundle 2023 (120 ct)",
@@ -5712,7 +6020,7 @@
     },
     "trick or trade booster bundle 2023 mini booster pack": {
       "display_name": "Trick or Trade BOOster Bundle 2023 - Mini Booster Pack",
-      "market_usd": 2.09
+      "market_usd": 2.12
     },
     "trick or trade booster bundle 2024 120 ct": {
       "display_name": "Trick or Trade BOOster Bundle 2024 (120 ct)",
@@ -5724,11 +6032,11 @@
     },
     "trick or trade booster bundle 2024 80 mini packs": {
       "display_name": "Trick or Trade BOOster Bundle 2024 (80 mini packs)",
-      "market_usd": 136.26
+      "market_usd": 139.23
     },
     "trick or trade booster bundle 2024 mini booster pack": {
       "display_name": "Trick or Trade BOOster Bundle 2024 - Mini Booster Pack",
-      "market_usd": 2.78
+      "market_usd": 2.73
     },
     "trick or trade booster bundle 40 ct": {
       "display_name": "Trick or Trade BOOster Bundle (40 ct)",
@@ -5736,7 +6044,7 @@
     },
     "trick or trade booster bundle mini booster pack": {
       "display_name": "Trick or Trade BOOster Bundle - Mini Booster Pack",
-      "market_usd": 2.18
+      "market_usd": 2.2
     },
     "true steel premium collection zacian": {
       "display_name": "True Steel Premium Collection [Zacian]",
@@ -5752,7 +6060,7 @@
     },
     "twilight masquerade booster box": {
       "display_name": "Twilight Masquerade Booster Box",
-      "market_usd": 353.33
+      "market_usd": 353.49
     },
     "twilight masquerade booster box case": {
       "display_name": "Twilight Masquerade Booster Box Case",
@@ -5764,7 +6072,7 @@
     },
     "twilight masquerade booster pack": {
       "display_name": "Twilight Masquerade Booster Pack",
-      "market_usd": 9.2
+      "market_usd": 9.12
     },
     "twilight masquerade booster pack art bundle set of 4": {
       "display_name": "Twilight Masquerade Booster Pack Art Bundle [Set of 4]",
@@ -5780,7 +6088,7 @@
     },
     "twilight masquerade elite trainer box": {
       "display_name": "Twilight Masquerade Elite Trainer Box",
-      "market_usd": 112.07
+      "market_usd": 112.29
     },
     "twilight masquerade elite trainer box case": {
       "display_name": "Twilight Masquerade Elite Trainer Box Case",
@@ -5812,7 +6120,7 @@
     },
     "twilight masquerade sleeved booster pack": {
       "display_name": "Twilight Masquerade Sleeved Booster Pack",
-      "market_usd": 11.38
+      "market_usd": 11.41
     },
     "twilight masquerade sleeved booster pack art bundle set of 4": {
       "display_name": "Twilight Masquerade Sleeved Booster Pack Art Bundle [Set of 4]",
@@ -5845,6 +6153,10 @@
     "ultra prism elite trainer box dusk mane necrozma": {
       "display_name": "Ultra Prism Elite Trainer Box [Dusk Mane Necrozma]",
       "market_usd": 775.64
+    },
+    "umbreon gx premium collection": {
+      "display_name": "Umbreon GX Premium Collection",
+      "market_usd": 950.0
     },
     "unbroken bonds booster box": {
       "display_name": "Unbroken Bonds Booster Box",
@@ -5888,7 +6200,7 @@
     },
     "unova heavy hitters premium collection": {
       "display_name": "Unova Heavy Hitters Premium Collection",
-      "market_usd": 112.06
+      "market_usd": 111.49
     },
     "unova mini tin alomomola axew": {
       "display_name": "Unova Mini Tin [Alomomola & Axew]",
@@ -5932,11 +6244,11 @@
     },
     "unova poster collection": {
       "display_name": "Unova Poster Collection",
-      "market_usd": 35.26
+      "market_usd": 34.99
     },
     "unova poster collection case": {
       "display_name": "Unova Poster Collection Case",
-      "market_usd": 190.82
+      "market_usd": 189.78
     },
     "unova two pack blister forces of nature trio": {
       "display_name": "Unova Two Pack Blister [Forces of Nature Trio]",
@@ -5972,7 +6284,7 @@
     },
     "victini": {
       "display_name": "Victini",
-      "market_usd": 1.0
+      "market_usd": 1.26
     },
     "victini 007 073 4 cinderace stamped": {
       "display_name": "Victini - 007/073 (#4 Cinderace Stamped)",
@@ -5984,7 +6296,7 @@
     },
     "victini 102 30th celebration": {
       "display_name": "Victini - 102 (30th Celebration)",
-      "market_usd": 20.06
+      "market_usd": 19.81
     },
     "victini 171 086": {
       "display_name": "Victini - 171/086",
@@ -6000,19 +6312,19 @@
     },
     "victini 208": {
       "display_name": "Victini - 208",
-      "market_usd": 7.97
+      "market_usd": 7.92
     },
     "victini 5 15": {
       "display_name": "Victini - 5/15",
-      "market_usd": 1.43
+      "market_usd": 1.41
     },
     "victini ex": {
       "display_name": "Victini ex",
-      "market_usd": 1.41
+      "market_usd": 1.36
     },
     "victini ex 142": {
       "display_name": "Victini ex - 142",
-      "market_usd": 4.61
+      "market_usd": 4.39
     },
     "victini master ball pattern": {
       "display_name": "Victini (Master Ball Pattern)",
@@ -6020,19 +6332,23 @@
     },
     "victini poke ball pattern": {
       "display_name": "Victini (Poke Ball Pattern)",
-      "market_usd": 0.27
+      "market_usd": 0.28
     },
     "victini prism star": {
       "display_name": "Victini Prism Star",
-      "market_usd": 30.57
+      "market_usd": 30.37
     },
     "victini prism star 2019 kaya lichtleitner": {
       "display_name": "Victini Prism Star - 2019 (Kaya Lichtleitner)",
       "market_usd": 17.83
     },
+    "victini sm225": {
+      "display_name": "Victini - SM225",
+      "market_usd": 2.41
+    },
     "victini v": {
       "display_name": "Victini V",
-      "market_usd": 1.1
+      "market_usd": 1.11
     },
     "victini v 025 202": {
       "display_name": "Victini V - 025/202",
@@ -6048,7 +6364,7 @@
     },
     "victini vmax": {
       "display_name": "Victini VMAX",
-      "market_usd": 3.27
+      "market_usd": 3.14
     },
     "victini vmax 022 163": {
       "display_name": "Victini VMAX - 022/163",
@@ -6056,7 +6372,7 @@
     },
     "victini vmax secret": {
       "display_name": "Victini VMAX (Secret)",
-      "market_usd": 19.7
+      "market_usd": 19.66
     },
     "virbank city gym 2015 patrick martinez": {
       "display_name": "Virbank City Gym - 2015 (Patrick Martinez)",
@@ -6080,7 +6396,7 @@
     },
     "vivid voltage booster pack": {
       "display_name": "Vivid Voltage Booster Pack",
-      "market_usd": 10.32
+      "market_usd": 10.38
     },
     "vivid voltage booster pack art bundle set of 4": {
       "display_name": "Vivid Voltage Booster Pack Art Bundle [Set of 4]",
@@ -6116,7 +6432,7 @@
     },
     "white flare binder collection": {
       "display_name": "White Flare Binder Collection",
-      "market_usd": 72.66
+      "market_usd": 72.82
     },
     "white flare binder unova poster collection sam s club": {
       "display_name": "White Flare Binder & Unova Poster Collection (Sam's Club)",
@@ -6124,7 +6440,7 @@
     },
     "white flare booster bundle": {
       "display_name": "White Flare Booster Bundle",
-      "market_usd": 93.68
+      "market_usd": 92.11
     },
     "white flare booster bundle display": {
       "display_name": "White Flare Booster Bundle Display",
@@ -6132,7 +6448,7 @@
     },
     "white flare booster pack": {
       "display_name": "White Flare Booster Pack",
-      "market_usd": 9.51
+      "market_usd": 9.68
     },
     "white flare center elite trainer box exclusive": {
       "display_name": "White Flare Pokemon Center Elite Trainer Box (Exclusive)",
@@ -6140,7 +6456,7 @@
     },
     "white flare elite trainer box": {
       "display_name": "White Flare Elite Trainer Box",
-      "market_usd": 159.82
+      "market_usd": 159.45
     },
     "white flare elite trainer box case": {
       "display_name": "White Flare Elite Trainer Box Case",
@@ -6148,15 +6464,15 @@
     },
     "white flare tech sticker collection": {
       "display_name": "White Flare Tech Sticker Collection",
-      "market_usd": 41.27
+      "market_usd": 41.22
     },
     "xerosic 2015 patrick martinez": {
       "display_name": "Xerosic - 2015 (Patrick Martinez)",
-      "market_usd": 0.29
+      "market_usd": 0.95
     },
     "zacian v union special collection": {
       "display_name": "Zacian V-UNION Special Collection",
-      "market_usd": 145.53
+      "market_usd": 141.39
     },
     "zangoose 2009 jason martinez": {
       "display_name": "Zangoose - 2009 (Jason Martinez)",
@@ -6165,6 +6481,10 @@
     "zubat 2015 patrick martinez": {
       "display_name": "Zubat - 2015 (Patrick Martinez)",
       "market_usd": 0.71
+    },
+    "zygarde complete forme pin collection": {
+      "display_name": "Zygarde Complete Forme Pin Collection",
+      "market_usd": 151.66
     }
   }
 }
